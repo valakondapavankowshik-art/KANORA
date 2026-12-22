@@ -18,6 +18,7 @@ from pydantic import BaseModel, Field
 from rag_engine import DATA_DIR, KanoraRAGEngine
 from studio_routes import router as studio_router
 from classroom_routes import router as classroom_router
+from tutor_routes import router as tutor_router
 
 app = FastAPI(
     title="KANORA API",
@@ -36,6 +37,7 @@ app.add_middleware(
 rag = KanoraRAGEngine()
 app.include_router(studio_router)
 app.include_router(classroom_router)
+app.include_router(tutor_router)
 
 
 # ---------- Request Models ----------

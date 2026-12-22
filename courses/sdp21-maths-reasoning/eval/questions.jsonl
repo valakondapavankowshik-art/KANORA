@@ -1,0 +1,10 @@
+{"question": "What is the standard form of a quadratic equation?", "expected_file": "algebra_notes.md", "expected_page": 2}
+{"question": "What does the discriminant delta = b^2 - 4ac tell us when delta < 0?", "expected_file": "algebra_notes.md", "expected_page": 2}
+{"question": "How do you solve x^2 - 5x + 6 = 0 using the quadratic formula?", "expected_file": "algebra_notes.md", "expected_page": 3}
+{"question": "What is the quadratic formula?", "expected_file": "algebra_notes.md", "expected_page": 3}
+{"question": "What does BODMAS stand for and how are division and multiplication ordered?", "expected_file": "algebra_notes.md", "expected_page": 4}
+{"question": "How do you verify a linear equation solution?", "expected_file": "algebra_notes.md", "expected_page": 1}
+{"question": "What is the power rule of differentiation?", "expected_file": "calculus_guide.md", "expected_page": 1}
+{"question": "What is the derivative of 4x^2 + 3x - 9?", "expected_file": "calculus_guide.md", "expected_page": 2}
+{"question": "Why must we add the constant of integration C?", "expected_file": "calculus_guide.md", "expected_page": 3}
+{"question": "What is the integral of 6x^2 + 4x + 5 dx?", "expected_file": "calculus_guide.md", "expected_page": 3}

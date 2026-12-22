@@ -14,17 +14,23 @@ import {
   History,
   Square,
   Sparkles,
+  Presentation,
+  PenTool,
 } from 'lucide-react';
 import { api } from '../api/client';
+import LiveProfessor from '../components/LiveProfessor';
+import AIWhiteboard from '../components/AIWhiteboard';
 
 const PACKS = [
+  { id: 'professor', code: 'LIVE', label: 'AI Professor (.pptx)', icon: Presentation, bg: '#FFF3C4' },
+  { id: 'whiteboard', code: 'BOARD', label: 'AI Whiteboard', icon: PenTool, bg: '#DCF2E5' },
   { id: 'sdp21', code: 'SDP 21', label: 'Maths Tutor', icon: Calculator, bg: '#FFE3D8' },
   { id: 'sdp41', code: 'SDP 41', label: 'SQL Coach', icon: Database, bg: '#DCEBF8' },
   { id: 'sdp49', code: 'SDP 49', label: 'Speaking Coach', icon: Mic, bg: '#EBE2F8' },
 ];
 
 export default function AIClassroom() {
-  const [pack, setPack] = useState('sdp21');
+  const [pack, setPack] = useState('professor');
   const [overview, setOverview] = useState(null);
   const [history, setHistory] = useState([]);
   const [errorMsg, setErrorMsg] = useState('');
@@ -255,7 +261,7 @@ export default function AIClassroom() {
       </div>
 
       {/* Course Pack Selector */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
         {PACKS.map((p) => {
           const Icon = p.icon;
           const active = pack === p.id;
@@ -286,6 +292,12 @@ export default function AIClassroom() {
           <AlertTriangle className="w-4 h-4 shrink-0" /> {errorMsg}
         </div>
       )}
+
+      {/* ==================== LIVE AI PROFESSOR (MODULE 1 & 2) ==================== */}
+      {pack === 'professor' && <LiveProfessor onOpenWhiteboard={() => setPack('whiteboard')} />}
+
+      {/* ==================== INTERACTIVE AI WHITEBOARD ==================== */}
+      {pack === 'whiteboard' && <AIWhiteboard initialSteps={mathRes?.steps || []} />}
 
       {/* ==================== SDP 21: MATHS REASONING TUTOR ==================== */}
       {pack === 'sdp21' && (

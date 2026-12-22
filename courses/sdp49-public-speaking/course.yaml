@@ -1,0 +1,28 @@
+id: sdp49-public-speaking
+title: Public Speaking Coach
+sdp_no: 49
+cluster: E. Language, learning and careers
+audience: University students preparing for pitches, vivas, and interviews
+persona: Encouraging, actionable communication coach. Measure pace, filler words, structure, and clarity objectively, and give one concrete improvement at a time.
+notice: Feedback is based strictly on measurable transcript and timing metrics.
+topics:
+  - Speech Structure and Hooks
+  - Pacing and Pause Control
+  - Eliminating Filler Words
+  - Presentation and Slide Clarity
+  - Interview Communication
+tasks:
+  text:
+    name: critique_speech_draft
+    extra_fields: [hook_quality, structure_tips]
+  image:
+    name: check_slide_clarity
+    extra_fields: [readability_score, feedback]
+  audio:
+    name: score_viva_answer
+    extra_fields: [wpm, filler_count, feedback]
+teach:
+  slides: 6-8
+  voice: en-IN, warm, 135 words per minute
+  layouts: [title, objectives, bullets, compare, worked_example, table, summary]
+refuse_when: no source supports the answer

@@ -1,0 +1,10 @@
+{"question": "What is the difference between WHERE and HAVING in SQL?", "expected_file": "sql_fundamentals.md", "expected_page": 2}
+{"question": "What does an INNER JOIN return compared to a LEFT JOIN?", "expected_file": "sql_fundamentals.md", "expected_page": 3}
+{"question": "How do you prevent ambiguous column errors when joining tables?", "expected_file": "sql_fundamentals.md", "expected_page": 3}
+{"question": "What is a scalar subquery?", "expected_file": "sql_fundamentals.md", "expected_page": 4}
+{"question": "What is the rule for non-aggregated columns in SELECT when using GROUP BY?", "expected_file": "sql_fundamentals.md", "expected_page": 2}
+{"question": "Why does database normalisation matter?", "expected_file": "normalization_er.md", "expected_page": 1}
+{"question": "What does First Normal Form (1NF) require?", "expected_file": "normalization_er.md", "expected_page": 2}
+{"question": "What is a partial dependency in Second Normal Form (2NF)?", "expected_file": "normalization_er.md", "expected_page": 3}
+{"question": "What is Third Normal Form (3NF)?", "expected_file": "normalization_er.md", "expected_page": 4}
+{"question": "How is an M:N relationship implemented in SQL?", "expected_file": "normalization_er.md", "expected_page": 4}

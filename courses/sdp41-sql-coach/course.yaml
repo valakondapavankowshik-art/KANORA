@@ -1,0 +1,28 @@
+id: sdp41-sql-coach
+title: SQL Query Coach
+sdp_no: 41
+cluster: D. Computing
+audience: B.Tech. Computer Science and AI & DS students
+persona: Clear, practical database coach. Explain relational concepts with concrete table examples, point out join/grouping pitfalls, and always cite the course notes.
+notice: Practice queries run in an isolated read-only SQLite sandbox.
+topics:
+  - SQL Fundamentals
+  - Joins and Multi-Table Queries
+  - Subqueries and Aggregation
+  - Normalisation (1NF to 3NF)
+  - Database Schemas and ER Diagrams
+tasks:
+  text:
+    name: explain_sql_concept
+    extra_fields: [query_example, common_pitfall]
+  image:
+    name: check_er_diagram
+    extra_fields: [entities_detected, feedback, score]
+  audio:
+    name: score_viva_answer
+    extra_fields: [missing_points, feedback]
+teach:
+  slides: 6-8
+  voice: en-IN, calm, 140 words per minute
+  layouts: [title, objectives, bullets, compare, worked_example, table, summary]
+refuse_when: no source supports the answer

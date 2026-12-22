@@ -163,4 +163,40 @@ export const api = {
   classroomSpeechAnalyze: (transcript, duration_sec, prompt_title) =>
     request('/classroom/speech/analyze', { method: 'POST', body: JSON.stringify({ transcript, duration_sec, prompt_title }) }),
   classroomHistory: () => request('/classroom/history'),
+
+  // KLH-AI Tutor (Problem 4: Teach Mode, Course Q&A, Eval, JWT Auth, Faculty & Admin)
+  tutorLogin: (email, password) =>
+    request('/tutor/auth/login', { method: 'POST', body: JSON.stringify({ email, password }) }),
+  tutorCourses: () => request('/tutor/courses'),
+  tutorEval: (courseId) => request(`/tutor/courses/${courseId}/eval`),
+  tutorTeach: (course_id, topic, level = 'beginner', duration_min = 5) =>
+    request('/tutor/teach', { method: 'POST', body: JSON.stringify({ course_id, topic, level, duration_min }) }),
+  tutorQa: (course_id, question) =>
+    request('/tutor/qa', { method: 'POST', body: JSON.stringify({ course_id, question }) }),
+  tutorPublish: (lesson_id, course_id, deck, token) =>
+    request('/tutor/faculty/publish', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ lesson_id, course_id, deck }),
+    }),
+  tutorFacultyAnalytics: (token) =>
+    request('/tutor/faculty/analytics', { headers: { Authorization: `Bearer ${token}` } }),
+  tutorUploadPack: (file, token) => {
+    const fd = new FormData();
+    fd.append('file', file);
+    return request('/tutor/courses/upload-pack', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}` },
+      body: fd,
+    });
+  },
+  tutorKillSwitch: (enabled, token) =>
+    request('/tutor/admin/kill-switch', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ enabled }),
+    }),
+  tutorTraces: (token) =>
+    request('/tutor/admin/traces', { headers: { Authorization: `Bearer ${token}` } }),
+  tutorMediaUrl: (path) => (path.startsWith('/api') ? path : `/api/tutor/media/${path}`),
 };

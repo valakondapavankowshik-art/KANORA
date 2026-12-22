@@ -21,6 +21,7 @@ COPY backend/requirements.txt ./backend/requirements.txt
 RUN pip install --no-cache-dir -r ./backend/requirements.txt
 
 COPY backend/ ./backend/
+COPY courses/ ./courses/
 COPY --from=frontend-builder /app/frontend/dist ./frontend/dist
 
 # Ensure KLH_Document.pdf exists inside container
