@@ -12,6 +12,7 @@ import {
   Sparkles,
   FolderKanban,
   Settings,
+  GraduationCap,
 } from 'lucide-react';
 import { KanoraMark } from './Illustrations';
 
@@ -19,6 +20,7 @@ const NAV_ITEMS = [
   { id: 'home', label: 'Home', icon: Home, badge: null },
   { id: 'chat', label: 'Ask KANORA', icon: MessageSquare, badge: 'KLH' },
   { id: 'studio', label: 'Doc Studio', icon: FolderKanban, badge: 'New' },
+  { id: 'classroom', label: 'AI Classroom', icon: GraduationCap, badge: 'T21' },
   { id: 'voice', label: 'Voice Space', icon: Mic, badge: 'Live' },
   { id: 'tools', label: 'Academic Tools', icon: LayoutGrid, badge: '10' },
   { id: 'history', label: 'History', icon: History, badge: null },

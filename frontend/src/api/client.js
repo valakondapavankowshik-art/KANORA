@@ -150,4 +150,17 @@ export const api = {
   // Diagnostics & AI API Test
   testAi: () => request('/settings/test-ai', { method: 'POST' }),
   diagnostics: () => request('/diagnostics'),
+
+  // AI Classroom (Problem 4 — Team 21)
+  classroomOverview: () => request('/classroom/overview'),
+  classroomMathPresets: () => request('/classroom/math/presets'),
+  classroomMathSolve: (problem, student_answer = '') =>
+    request('/classroom/math/solve', { method: 'POST', body: JSON.stringify({ problem, student_answer }) }),
+  classroomSqlSetup: () => request('/classroom/sql/setup'),
+  classroomSqlRun: (query, challenge_id = null) =>
+    request('/classroom/sql/run', { method: 'POST', body: JSON.stringify({ query, challenge_id }) }),
+  classroomSpeechPrompts: () => request('/classroom/speech/prompts'),
+  classroomSpeechAnalyze: (transcript, duration_sec, prompt_title) =>
+    request('/classroom/speech/analyze', { method: 'POST', body: JSON.stringify({ transcript, duration_sec, prompt_title }) }),
+  classroomHistory: () => request('/classroom/history'),
 };

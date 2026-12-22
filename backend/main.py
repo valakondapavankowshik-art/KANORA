@@ -17,11 +17,12 @@ from pydantic import BaseModel, Field
 
 from rag_engine import DATA_DIR, KanoraRAGEngine
 from studio_routes import router as studio_router
+from classroom_routes import router as classroom_router
 
 app = FastAPI(
     title="KANORA API",
-    description="Your Intelligent Academic Companion — Grounded RAG API for KLH Y25 B.Tech. AI & DS Regulations",
-    version="2.0.0",
+    description="Your Intelligent Academic Companion — Grounded RAG API for KLH Y25 B.Tech. AI & DS Regulations + Smart Document Studio + AI Classroom (Team 21)",
+    version="3.0.0",
 )
 
 app.add_middleware(
@@ -34,6 +35,7 @@ app.add_middleware(
 
 rag = KanoraRAGEngine()
 app.include_router(studio_router)
+app.include_router(classroom_router)
 
 
 # ---------- Request Models ----------

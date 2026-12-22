@@ -93,6 +93,14 @@ export default function Dashboard({ onNavigate, onAskQuick, onOpenPdf, stats }) 
                 <BookOpen className="w-4 h-4" />
                 Document Studio
               </button>
+              <button
+                type="button"
+                onClick={() => onNavigate('classroom')}
+                className="editorial-pill inline-flex items-center gap-2 px-5 py-3.5 bg-green-soft hover:bg-green hover:text-cream-soft text-charcoal font-bold text-sm"
+              >
+                <Sparkles className="w-4 h-4" />
+                AI Classroom
+              </button>
             </div>
 
             {/* Quick inline question bar */}

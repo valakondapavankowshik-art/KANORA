@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { BookOpen, Menu, X, MessageSquare, Mic, LayoutGrid, Home, History, PanelRightOpen, PanelRightClose, FolderKanban, Settings } from 'lucide-react';
+import { BookOpen, Menu, X, MessageSquare, Mic, LayoutGrid, Home, History, PanelRightOpen, PanelRightClose, FolderKanban, Settings, GraduationCap } from 'lucide-react';
 import { api } from './api/client';
 import Sidebar from './components/Sidebar';
 import BottomNav from './components/BottomNav';
@@ -13,6 +13,7 @@ import ToolsPage from './pages/ToolsPage';
 import HistoryPage from './pages/HistoryPage';
 import SmartDocumentStudio from './pages/SmartDocumentStudio';
 import SettingsDiagnostics from './pages/SettingsDiagnostics';
+import AIClassroom from './pages/AIClassroom';
 
 const STORAGE_KEY = 'kanora_chat_sessions_v1';
 
@@ -337,6 +338,8 @@ export default function App() {
 
               {activeRoute === 'studio' && <SmartDocumentStudio />}
 
+              {activeRoute === 'classroom' && <AIClassroom />}
+
               {activeRoute === 'settings' && (
                 <SettingsDiagnostics onOpenPdf={(p) => handleOpenPdf(p)} />
               )}
@@ -402,6 +405,7 @@ export default function App() {
                   { id: 'home', label: 'Home Dashboard', icon: Home },
                   { id: 'chat', label: 'Ask KANORA', icon: MessageSquare },
                   { id: 'studio', label: 'Smart Document Studio', icon: FolderKanban },
+                  { id: 'classroom', label: 'AI Classroom (Team 21)', icon: GraduationCap },
                   { id: 'voice', label: 'Live Voice Space', icon: Mic },
                   { id: 'tools', label: 'Academic Tools (10)', icon: LayoutGrid },
                   { id: 'history', label: 'Conversation History', icon: History },
