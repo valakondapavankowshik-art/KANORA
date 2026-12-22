@@ -206,6 +206,61 @@ export default function Dashboard({ onNavigate, onAskQuick, onOpenPdf, stats }) 
           ))}
         </div>
       </section>
+
+      {/* Team Kanora — Founders & Creators */}
+      <section className="editorial-card bg-cream-soft p-6 sm:p-8 space-y-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div className="flex flex-wrap items-center gap-2 mb-2">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange text-cream-soft border-[1.5px] border-charcoal text-[11px] font-bold">
+                Team: Kanora
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-yellow-soft border-[1.5px] border-charcoal text-[11px] font-bold text-charcoal">
+                AUDITORIUM
+              </span>
+            </div>
+            <h2 className="font-display font-extrabold text-2xl sm:text-3xl text-charcoal">
+              Founders of KANORA
+            </h2>
+            <p className="text-sm text-muted mt-0.5">
+              Conceptualized, designed & built with care for KL Deemed to be University students.
+            </p>
+          </div>
+          <span className="text-xs font-mono font-bold px-3 py-1 rounded-full bg-green-soft border border-charcoal">
+            GENesis AI 1.0 Hackathon
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          {[
+            { id: '2510030064', name: 'Patlolla Harini', initials: 'PH', bg: '#FFE3D8', badge: '#FF6330' },
+            { id: '2510030042', name: 'Sravya Kusetty', initials: 'SK', bg: '#EBE2F8', badge: '#9875C9' },
+            { id: '2510030143', name: 'Charitha', initials: 'CH', bg: '#FFF3C4', badge: '#FFD34D' },
+            { id: '2510039434', name: 'Manisha', initials: 'MA', bg: '#DCF2E5', badge: '#67B98B' },
+          ].map((member) => (
+            <div
+              key={member.id}
+              className="p-4 rounded-2xl border-[1.5px] border-charcoal shadow-pill flex items-center gap-3.5 transition-transform hover:-translate-y-0.5"
+              style={{ backgroundColor: member.bg }}
+            >
+              <div
+                className="w-11 h-11 rounded-2xl border-[1.5px] border-charcoal flex items-center justify-center font-display font-extrabold text-sm text-charcoal shrink-0"
+                style={{ backgroundColor: member.badge }}
+              >
+                {member.initials}
+              </div>
+              <div className="min-w-0">
+                <div className="font-display font-bold text-base text-charcoal truncate">
+                  {member.name}
+                </div>
+                <div className="font-mono text-xs font-semibold text-ink/80 mt-0.5">
+                  {member.id}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

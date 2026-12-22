@@ -343,6 +343,11 @@ export default function App() {
             </motion.div>
           </AnimatePresence>
         </main>
+
+        <footer className="px-4 sm:px-6 lg:px-8 pb-24 md:pb-5 pt-2 text-center text-[11px] font-medium text-muted no-print">
+          <span className="font-bold text-charcoal">KANORA</span> · Founded by{' '}
+          <span className="font-bold text-ink">Team Kanora</span> (AUDITORIUM) — Patlolla Harini, Sravya Kusetty, Charitha &amp; Manisha
+        </footer>
       </div>
 
       {/* Right-Side Collapsible Evidence & PDF Preview Panel (Desktop XL+) */}
