@@ -14,6 +14,7 @@ import {
   Download,
 } from 'lucide-react';
 import { api } from '../api/client';
+import ThreeDMathsLab from './ThreeDMathsLab';
 
 export default function AdvancedClassroomHub() {
   const [sub, setSub] = useState('lab'); // lab | scan | quiz | podcast | room | kit
@@ -186,6 +187,9 @@ export default function AdvancedClassroomHub() {
               <circle cx={180 + xProbe * 32} cy={130 - yAtProbe * 12} r="5.5" fill="#9875C9" stroke="#202020" strokeWidth="1.8" />
             </svg>
           </div>
+          <div className="lg:col-span-12">
+            <ThreeDMathsLab />
+          </div>
         </div>
       )}
 
@@ -300,9 +304,14 @@ export default function AdvancedClassroomHub() {
           </div>
           {podRes && (
             <div className="space-y-2">
+            <div className="flex flex-wrap gap-2">
               <button type="button" onClick={() => speak(podRes.dialogue.map((d) => `${d.speaker} says: ${d.text}`).join('. '))} className="editorial-pill px-3 py-1.5 bg-yellow-soft text-xs font-bold inline-flex items-center gap-1">
                 <Volume2 className="w-3.5 h-3.5" /> Play Podcast Audio
               </button>
+              <a href={`/api/tutor/podcast/audio?course_id=${courseId}&topic=${encodeURIComponent(podTopic)}`} className="editorial-pill px-3 py-1.5 bg-green-soft text-xs font-bold inline-flex items-center gap-1">
+                <Download className="w-3.5 h-3.5" /> Download .wav
+              </a>
+            </div>
               {podRes.dialogue.map((d, i) => (
                 <div key={i} className={`p-3 rounded-2xl border border-charcoal text-xs ${d.speaker === 'Professor' ? 'bg-white' : 'bg-lavender-soft'}`}>
                   <strong>{d.speaker}:</strong> {d.text}

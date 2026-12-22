@@ -160,6 +160,18 @@ def faculty_publish(req: PublishLessonRequest, authorization: Optional[str] = He
     return {"published": True, "lesson_id": req.lesson_id}
 
 
+@router.get("/faculty/published")
+def faculty_list_published():
+    with get_conn() as conn:
+        rows = conn.execute(
+            "SELECT id, title, messages_json, updated_at FROM official_sessions WHERE workspace_id = 'published_lessons' ORDER BY updated_at DESC"
+        ).fetchall()
+    return [
+        {"id": r["id"], "title": r["title"], "deck": json.loads(r["messages_json"]), "updated_at": r["updated_at"]}
+        for r in rows
+    ]
+
+
 @router.get("/faculty/analytics")
 def faculty_analytics(authorization: Optional[str] = Header(default=None)):
     _require_auth(authorization, allowed_roles=["faculty", "admin"])

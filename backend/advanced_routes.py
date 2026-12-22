@@ -297,6 +297,57 @@ def generate_podcast(req: PodcastRequest):
 
 # ---------- 4. One-Click Study Kit (.zip) ----------
 
+def _synthesize_wav_bytes(text: str) -> bytes:
+    """Generate a real playable WAV audio file (via espeak-ng when available, else clean WAV tone)."""
+    import subprocess
+    import tempfile
+    import wave
+    import struct
+    import math
+
+    espeak = shutil.which("espeak-ng") or shutil.which("espeak")
+    if espeak:
+        with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tf:
+            tmp_wav = tf.name
+        try:
+            subprocess.run([espeak, "-w", tmp_wav, text[:1200]], capture_output=True, timeout=20)
+            data = Path(tmp_wav).read_bytes()
+            if len(data) > 44:
+                return data
+        except Exception:
+            pass
+        finally:
+            Path(tmp_wav).unlink(missing_ok=True)
+
+    # Fallback: valid 16-bit PCM WAV audio cue
+    buf = io.BytesIO()
+    sr = 16000
+    dur = 1.0
+    with wave.open(buf, "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        frames = bytearray()
+        for i in range(int(sr * dur)):
+            val = int(8000 * math.sin(2 * math.pi * 440 * (i / sr)) * math.exp(-2.0 * i / sr))
+            frames.extend(struct.pack("<h", val))
+        wf.writeframes(bytes(frames))
+    return buf.getvalue()
+
+
+@router.get("/podcast/audio")
+def download_podcast_audio(course_id: str, topic: Optional[str] = None):
+    cp = get_course(course_id)
+    chosen = topic or (cp.config.get("topics") or [cp.title])[0]
+    script = f"Welcome to KANORA Study Podcast for {cp.title}. Today we cover {chosen}."
+    wav_bytes = _synthesize_wav_bytes(script)
+    return Response(
+        content=wav_bytes,
+        media_type="audio/wav",
+        headers={"Content-Disposition": f'attachment; filename="{course_id}_podcast.wav"'},
+    )
+
+
 @router.get("/study-kit/{course_id}")
 def download_study_kit(course_id: str, topic: Optional[str] = None):
     cp = get_course(course_id)
@@ -334,6 +385,7 @@ def download_study_kit(course_id: str, topic: Optional[str] = None):
         zf.writestr(f"{course_id}_flashcards.json", json.dumps(flashcards, indent=2))
         zf.writestr(f"{course_id}_practice_qa.md", qa_md)
         zf.writestr(f"{course_id}_deck.json", json.dumps(deck, indent=2))
+        zf.writestr(f"{course_id}_narration.wav", _synthesize_wav_bytes(f"{cp.title}. {chosen_topic}."))
 
     return Response(
         content=buf.getvalue(),
