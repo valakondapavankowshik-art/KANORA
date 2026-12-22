@@ -308,6 +308,20 @@ def download_study_kit(course_id: str, topic: Optional[str] = None):
         f"## {sl['title']}\n" + "\n".join(f"- {b['text']} ({b['source']['file']} p.{b['source']['page']})" for b in sl["bullets"])
         for sl in deck["slides"]
     )
+    formulas_md = f"# {cp.title} — Key Definitions & Formulas\n\n" + "\n".join(
+        f"- {b['narration']} ({b['source']['file']} p.{b['source']['page']})"
+        for sl in deck["slides"]
+        for b in sl["bullets"]
+    )
+    flashcards = [
+        {"front": f"{sl['title']} ({b['source']['file']} p.{b['source']['page']})", "back": b["narration"]}
+        for sl in deck["slides"]
+        for b in sl["bullets"]
+    ]
+    qa_md = f"# {cp.title} — Practice Questions & Model Answers\n\n" + "\n\n".join(
+        f"### Q{i+1}: Explain {sl['title']}\n**Model Answer:** {sl['bullets'][0]['narration']} ({sl['bullets'][0]['source']['file']} p.{sl['bullets'][0]['source']['page']})"
+        for i, sl in enumerate(deck["slides"][1:5]) if sl.get("bullets")
+    )
     pdf_bytes, _, _ = export_content(f"{cp.title} — {chosen_topic}", notes_md, "pdf")
 
     buf = io.BytesIO()
@@ -316,6 +330,9 @@ def download_study_kit(course_id: str, topic: Optional[str] = None):
             zf.write(pptx_file, arcname=f"{course_id}_lesson.pptx")
         zf.writestr(f"{course_id}_notes.pdf", pdf_bytes)
         zf.writestr(f"{course_id}_summary.md", notes_md)
+        zf.writestr(f"{course_id}_formulas_definitions.md", formulas_md)
+        zf.writestr(f"{course_id}_flashcards.json", json.dumps(flashcards, indent=2))
+        zf.writestr(f"{course_id}_practice_qa.md", qa_md)
         zf.writestr(f"{course_id}_deck.json", json.dumps(deck, indent=2))
 
     return Response(
@@ -325,16 +342,99 @@ def download_study_kit(course_id: str, topic: Optional[str] = None):
     )
 
 
-# ---------- 5. Lecture Video (.mp4) ----------
+# ---------- 5. Lecture Video (.mp4) via FFmpeg ----------
 
-@router.get("/video/{lesson_id}")
-def export_lecture_video(lesson_id: str):
-    if not shutil.which("ffmpeg"):
+@router.get("/video/{course_id}")
+def export_lecture_video(course_id: str, topic: Optional[str] = None):
+    ffmpeg_bin = shutil.which("ffmpeg")
+    if not ffmpeg_bin:
         raise HTTPException(
             status_code=501,
-            detail="FFmpeg is not installed on this container host, so genuine MP4 rendering cannot run. Download the .pptx or Study Kit .zip instead.",
+            detail="FFmpeg is not installed on this host, so genuine MP4 rendering cannot run.",
         )
-    raise HTTPException(status_code=501, detail="FFmpeg pipeline requires pre-rendered WAV narration clips.")
+    import subprocess
+    import tempfile
+    from PIL import Image, ImageDraw
+
+    cp = get_course(course_id)
+    chosen_topic = topic or (cp.config.get("topics") or [cp.title])[0]
+    deck = generate_lesson_deck(course_id, chosen_topic, "beginner", 5)
+
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_path = Path(tmp)
+        for idx, sl in enumerate(deck["slides"], 1):
+            img = Image.new("RGB", (1280, 720), (247, 241, 227))
+            draw = ImageDraw.Draw(img)
+            draw.rectangle([0, 0, 1280, 96], fill=(30, 41, 82))
+            draw.rectangle([1120, 20, 1240, 76], fill=(122, 28, 36))
+            draw.text((40, 32), f"{sl['n']}. {sl['title'][:60]}", fill=(255, 255, 255))
+            draw.text((1158, 38), "KLH", fill=(255, 255, 255))
+            y = 140
+            for b in sl.get("bullets", [])[:4]:
+                draw.text((55, y), f"• {b['text'][:85]}", fill=(32, 32, 32))
+                y += 70
+            draw.text((40, 675), f"KANORA KLH-AI Tutor | {cp.title} | Slide {idx}/{len(deck['slides'])}", fill=(122, 28, 36))
+            img.save(str(tmp_path / f"slide_{idx:02d}.png"))
+
+        out_mp4 = tmp_path / f"{course_id}_lecture.mp4"
+        cmd = [
+            ffmpeg_bin, "-y", "-framerate", "0.25",
+            "-i", str(tmp_path / "slide_%02d.png"),
+            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "24",
+            str(out_mp4),
+        ]
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
+        if proc.returncode != 0 or not out_mp4.exists():
+            raise HTTPException(status_code=500, detail=f"FFmpeg failed: {proc.stderr[:200]}")
+        return Response(
+            content=out_mp4.read_bytes(),
+            media_type="video/mp4",
+            headers={"Content-Disposition": f'attachment; filename="{course_id}_lecture.mp4"'},
+        )
+
+
+# ---------- 6. Exam Rescue Teacher ----------
+
+class ExamRescueRequest(BaseModel):
+    course_id: str
+    exam_date: str = "Tomorrow"
+    hours_available: float = Field(default=6.0, ge=1, le=100)
+    exam_marks: int = 45
+
+
+@router.post("/exam-rescue", response_model=TutorEnvelope)
+def exam_rescue_plan(req: ExamRescueRequest):
+    t0 = time.time()
+    cp = get_course(req.course_id)
+    topics = cp.config.get("topics", [cp.title])
+    schedule = [
+        {"slot": f"Block {i+1}", "topic": t, "minutes": int((req.hours_available * 60) / max(1, len(topics[:4])))}
+        for i, t in enumerate(topics[:4])
+    ]
+    questions_45 = [
+        {
+            "q": f"Q{i+1} [15 Marks]: Explain {topics[i % len(topics)]} with definitions, rules, and a worked example from {cp.title}.",
+            "source": f"{cp.chunks[i % len(cp.chunks)]['file']} p.{cp.chunks[i % len(cp.chunks)]['page']}" if cp.chunks else cp.title,
+        }
+        for i in range(3)
+    ]
+    latency = int((time.time() - t0) * 1000)
+    return TutorEnvelope(
+        course_id=req.course_id,
+        task="exam_rescue",
+        modality="text",
+        result={
+            "exam_date": req.exam_date,
+            "exam_marks": req.exam_marks,
+            "schedule": schedule,
+            "questions_45_marks": questions_45,
+            "disclaimer": "Practice questions are grounded in course sources and are NOT guaranteed to appear in the actual exam.",
+        },
+        sources=[],
+        notice=cp.config.get("notice"),
+        model=ModelInfo(provider="kanora-local", name="exam-rescue-v1", mode="offline" if get_offline_kill_switch() else "online"),
+        metrics=MetricsInfo(latency_ms=latency),
+    )
 
 
 # ---------- 6. Group Study Room (Real WebSocket) ----------
