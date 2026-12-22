@@ -199,7 +199,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex paper-canvas text-charcoal overflow-x-hidden">
+    <div className="min-h-screen flex paper-canvas text-charcoal overflow-x-clip">
       {/* Persistent Collapsible Left Sidebar (Desktop) */}
       <Sidebar
         activeRoute={activeRoute}

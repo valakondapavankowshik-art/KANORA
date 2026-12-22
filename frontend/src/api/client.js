@@ -1,4 +1,4 @@
-const API_BASE = '/api';
+const API_BASE = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '');
 
 export function getWorkspaceId() {
   try {
@@ -83,7 +83,7 @@ export const api = {
     fd.append('file', file);
     return request('/documents/upload', { method: 'POST', body: fd });
   },
-  pdfUrl: (download = false) => `/api/documents/pdf${download ? '?download=true' : ''}`,
+  pdfUrl: (download = false) => `${API_BASE}/documents/pdf${download ? '?download=true' : ''}`,
   testQueries: () => request('/test-queries'),
   runTestQueries: () => request('/test-queries/run', { method: 'POST' }),
 
@@ -110,7 +110,7 @@ export const api = {
   studioListDocs: () => request('/studio/documents'),
   studioGetDoc: (id) => request(`/studio/documents/${id}`),
   studioRawUrl: (id, download = false) =>
-    `/api/studio/documents/${id}/raw?ws=${encodeURIComponent(getWorkspaceId())}${download ? '&download=true' : ''}`,
+    `${API_BASE}/studio/documents/${id}/raw?ws=${encodeURIComponent(getWorkspaceId())}${download ? '&download=true' : ''}`,
   studioDeleteDoc: (id) => request(`/studio/documents/${id}`, { method: 'DELETE' }),
   studioClearDocs: () => request('/studio/documents', { method: 'DELETE' }),
   studioSummarize: (payload) =>
@@ -135,7 +135,7 @@ export const api = {
     return request(`/studio/compress-upload?level=${encodeURIComponent(level)}`, { method: 'POST', body: fd });
   },
   studioCompressedUrl: (compId, download = false) =>
-    `/api/studio/compressed/${compId}${download ? '?download=true' : ''}`,
+    `${API_BASE}/studio/compressed/${compId}${download ? '?download=true' : ''}`,
   studioExport: (title, content, format) =>
     downloadBlob('/studio/export', { method: 'POST', body: JSON.stringify({ title, content, format }) }, `kanora_export.${format}`),
 
