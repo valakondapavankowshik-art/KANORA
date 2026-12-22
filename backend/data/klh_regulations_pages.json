@@ -1,0 +1,793 @@
+[
+  {
+    "page_number": 2,
+    "pdf_index": 1,
+    "title": "Program Educational Objectives (PEOs)",
+    "sections": [
+      {
+        "heading": "Program Educational Objectives (PEOs)",
+        "content": "Y25: B.Tech. - Artificial Intelligence and Data Science. Koneru Lakshmaiah Education Foundation (Deemed to be University). Program Educational Objectives (PEOs):\nPEO 1: Practice engineering in a broad range of industrial, societal and real-world applications.\nPEO 2: Pursue advanced education, research and development, and other creative and innovative efforts in science, engineering, and technology, as well as other professional careers.\nPEO 3: Conduct themselves in a responsible, professional, and ethical manner.\nPEO 4: Participate as leaders in their fields of expertise and in activities that support service and economic development throughout the world."
+      }
+    ],
+    "tables": [
+      {
+        "name": "PEOs",
+        "headers": [
+          "PEO",
+          "PEO Description"
+        ],
+        "rows": [
+          [
+            "1",
+            "Practice engineering in a broad range of industrial, societal and real-world applications."
+          ],
+          [
+            "2",
+            "Pursue advanced education, research and development, and other creative and innovative efforts in science, engineering, and technology, as well as other professional careers."
+          ],
+          [
+            "3",
+            "Conduct themselves in a responsible, professional, and ethical manner."
+          ],
+          [
+            "4",
+            "Participate as leaders in their fields of expertise and in activities that support service and economic development throughout the world."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "page_number": 3,
+    "pdf_index": 2,
+    "title": "Program Outcomes & Program Specific Outcomes (PO & PSO)",
+    "sections": [
+      {
+        "heading": "Program Outcomes & Program Specific Outcomes (PO & PSO)",
+        "content": "Y25: B.Tech. - Artificial Intelligence and Data Science Program Outcomes (PO1–PO11) and Program Specific Outcomes (PSO1–PSO3):\nPO1 Engineering Knowledge: Apply knowledge of mathematics, natural science, computing, engineering fundamentals and an engineering specialization as specified in WK1 to WK4 respectively to develop to the solution of complex engineering problems.\nPO2 Problem Analysis: Identify, formulate, review research literature and analyze complex engineering problems reaching substantiated conclusions with consideration for sustainable development. (WK1 to WK4)\nPO3 Design/Development of Solutions: Design creative solutions for complex engineering problems and design/develop systems/components/processes to meet identified needs with consideration for the public health and safety, whole-life cost, net zero carbon, culture, society and environment as required. (WK5)\nPO4 Conduct Investigations of Complex Problems: Conduct investigations of complex engineering problems using research-based knowledge including design of experiments, modelling, analysis & interpretation of data to provide valid conclusions. (WK8).\nPO5 Engineering Tool Usage: Create, select and apply appropriate techniques, resources and modern engineering & IT tools, including prediction and modelling recognizing their limitations to solve complex engineering problems. (WK2 and WK6)\nPO6 The Engineer and The World: Analyze and evaluate societal and environmental aspects while solving complex engineering problems for its impact on sustainability with reference to economy, health, safety, legal framework, culture and environment. (WK1, WK5, and WK7).\nPO7 Ethics: Apply ethical principles and commit to professional ethics, human values, diversity and inclusion; adhere to national & international laws. (WK9)\nPO8 Individual and Collaborative Team work: Function effectively as an individual, and as a member or leader in diverse/multi-disciplinary teams.\nPO9 Communication: Communicate effectively and inclusively within the engineering community and society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations considering cultural, language, and learning differences\nPO10 Project Management and Finance: Apply knowledge and understanding of engineering management principles and economic decision-making and apply these to ones own work, as a member and leader in a team, and to manage projects and in multidisciplinary environments.\nPO11 Life-Long Learning: Recognize the need for, and have the preparation and ability for i) independent and life-long learning ii) adaptability to new and emerging technologies and iii) critical thinking in the broadest context of technological change. (WK8)\nPSO1: An ability to design and develop Artificial Intelligence technology into innovative products for solving real world problems.\nPSO2: An ability to design and develop Data Science methods for analyzing massive datasets to extract insights by applying AI as a tool.\nPSO3: An Ability to develop scalable, secure and ethical AI solutions for data-driven decision-making process optimization, and automation across domain."
+      }
+    ],
+    "tables": [
+      {
+        "name": "PO & PSO",
+        "headers": [
+          "PO/PSO",
+          "PO/PSO Description"
+        ],
+        "rows": [
+          [
+            "PO1",
+            "Engineering Knowledge: Apply knowledge of mathematics, natural science, computing, engineering fundamentals and an engineering specialization as specified in WK1 to WK4 respectively to develop to the solution of complex engineering problems."
+          ],
+          [
+            "PO2",
+            "Problem Analysis: Identify, formulate, review research literature and analyze complex engineering problems reaching substantiated conclusions with consideration for sustainable development. (WK1 to WK4)"
+          ],
+          [
+            "PO3",
+            "Design/Development of Solutions: Design creative solutions for complex engineering problems and design/develop systems/components/processes to meet identified needs with consideration for the public health and safety, whole-life cost, net zero carbon, culture, society and environment as required. (WK5)"
+          ],
+          [
+            "PO4",
+            "Conduct Investigations of Complex Problems: Conduct investigations of complex engineering problems using research-based knowledge including design of experiments, modelling, analysis & interpretation of data to provide valid conclusions. (WK8)."
+          ],
+          [
+            "PO5",
+            "Engineering Tool Usage: Create, select and apply appropriate techniques, resources and modern engineering & IT tools, including prediction and modelling recognizing their limitations to solve complex engineering problems. (WK2 and WK6)"
+          ],
+          [
+            "PO6",
+            "The Engineer and The World: Analyze and evaluate societal and environmental aspects while solving complex engineering problems for its impact on sustainability with reference to economy, health, safety, legal framework, culture and environment. (WK1, WK5, and WK7)."
+          ],
+          [
+            "PO7",
+            "Ethics: Apply ethical principles and commit to professional ethics, human values, diversity and inclusion; adhere to national & international laws. (WK9)"
+          ],
+          [
+            "PO8",
+            "Individual and Collaborative Team work: Function effectively as an individual, and as a member or leader in diverse/multi-disciplinary teams."
+          ],
+          [
+            "PO9",
+            "Communication: Communicate effectively and inclusively within the engineering community and society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations considering cultural, language, and learning differences"
+          ],
+          [
+            "PO10",
+            "Project Management and Finance: Apply knowledge and understanding of engineering management principles and economic decision-making and apply these to ones own work, as a member and leader in a team, and to manage projects and in multidisciplinary environments."
+          ],
+          [
+            "PO11",
+            "Life-Long Learning: Recognize the need for, and have the preparation and ability for i) independent and life-long learning ii) adaptability to new and emerging technologies and iii) critical thinking in the broadest context of technological change. (WK8)"
+          ],
+          [
+            "PSO1",
+            "An ability to design and develop Artificial Intelligence technology into innovative products for solving real world problems."
+          ],
+          [
+            "PSO2",
+            "An ability to design and develop Data Science methods for analyzing massive datasets to extract insights by applying AI as a tool."
+          ],
+          [
+            "PSO3",
+            "An Ability to develop scalable, secure and ethical AI solutions for data-driven decision-making process optimization, and automation across domain."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "page_number": 4,
+    "pdf_index": 3,
+    "title": "Program Rules & Regulations",
+    "sections": [
+      {
+        "heading": "Admission Eligibility Criteria",
+        "content": "A Pass in 10+2 or equivalent examination with 60% in aggregate and 60% and above (or) equivalent CGPA in Group subjects - Physics, Chemistry and Mathematics."
+      },
+      {
+        "heading": "Program Structure and Curriculum",
+        "content": "For each academic program, the curriculum serves as a framework that specifies the credits, course category, codes, titles, and delivery methods (Lectures, Tutorials, Practice, Skills, Projects, Self-Study, Capstone Design, etc.) under the Choice-Based Credit System (CBCS). The curriculum is designed, implemented, and assessed following the Outcome-Based Education (OBE) framework. In designing the curriculum, we ensure the integration of key contemporary and traditional values by embedding Indian Knowledge Systems (IKS), Sustainable Development Goals (SDGs), and Design Thinking principles into courses at their inception.\nEach Academic Year consists of two regular semesters, each approximately 20 weeks including classwork and exams:\n- Odd Semester: July to December\n- Even Semester: December to May\nA Summer Term may be offered from May to June but is not considered a regular semester for calculating program duration.\nStudents have the flexibility to choose courses as prescribed by KLEF.\nEach course has a Lecture-Tutorial-Practice-Skill (L-T-P-S) component."
+      },
+      {
+        "heading": "Course Credit Structure",
+        "content": "Credits are allocated to courses based on the L-T-P-S structure:\n- Every Lecture or Tutorial hour equals 1 credit.\n- Every Practical hour equals 0.5 credits.\n- Every Skill-based practice hour equals 0.25 credits."
+      },
+      {
+        "heading": "Course Precedence",
+        "content": "The following are the guidelines for registering into courses with pre-requisites.\n- A course may have one or more of its preceding course(s) as pre-requisite(s).\n- To register for a course, the student must successfully be promoted in these course(s) earmarked as pre-requisite(s) for that course."
+      },
+      {
+        "heading": "Academic Flexibilities - Major Flexibilities",
+        "content": "Honors: Honors can be awarded if students complete additional courses from their core program and earn 20 extra credits through specified category of courses and achieve the prescribed CGPA/SGPA, and fulfill the defined outcomes and targets outlined in the degree requirements.\nHonors through Research: Honors through Research offers students the chance to explore their chosen field of study in greater depth, cultivate valuable research skills, and make meaningful contributions to their specific area of interest. Students can be awarded this Degree upon fulfilling the requirement of earning an additional 20 credits through specified category of courses and achieve the prescribed CGPA/SGPA, and fulfill the defined outcomes and targets outlined in the degree requirements."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 5,
+    "pdf_index": 4,
+    "title": "Academic Flexibilities & Program Add-ons",
+    "sections": [
+      {
+        "heading": "Academic Flexibilities - Major Flexibilities",
+        "content": "Honors through Innovation: Honors through Innovation emphasize the exploration of innovative ideas, problem-solving, and creative thinking within a particular field of study. It may provide opportunities for students to engage in innovative projects, research, or entrepreneurial activities. Students can be awarded their degree upon successful completion of additional courses from their core program and earning an extra 20 credits through specified category of courses and achieve the prescribed CGPA/SGPA, and fulfill the defined outcomes and targets outlined in the degree requirements.\nHonors through Experiential Learning: Honors through Experiential Learning focuses on hands-on, practical experiences that complement and enhance traditional classroom learning. Students will be eligible for the degree upon the successful completion of additional courses from their core program and the attainment of 20 extra credits through specified category of courses and achieve the prescribed CGPA/SGPA, and fulfill the defined outcomes and targets outlined in the degree requirements.\nNote: For the above-mentioned major flexibilities, if a student fails to meet the prescribed CGPA/SGPA requirements along with the specific outcome/targets outlined for the respective degree, at any point after registration, then they will lose their eligibility for the honors degree. In such cases, the student will be awarded only the regular B.Tech. Degree. However, a separate grade sheet will be issued, listing the additional courses successfully completed by the student."
+      },
+      {
+        "heading": "Program Add-ons",
+        "content": "Specialization: Specialization degree can be awarded if student completes five professional electives in the same track of his/her interest in addition to fulfilling all other degree requirements.\nMinor: Minor degree can be awarded if student fulfills all the program requirements of their discipline and are successful in completing a specified set of courses from another discipline through which they earn an additional 20 credits are eligible to get minor degree in that discipline.\nDouble Major: Double Major degree can be awarded if student earns 40 additional credits from the selected second major stream in addition to fulfilling the requirements of their first major."
+      }
+    ],
+    "tables": [
+      {
+        "name": "Degree Combination Matrix (Major Flexibilities × Program Add-Ons)",
+        "headers": [
+          "Program Add-On",
+          "No Major Flexibility",
+          "Major Flexibility: Honors",
+          "Honors through Research",
+          "Honors through Innovation",
+          "Honors through Experiential Learning"
+        ],
+        "rows": [
+          [
+            "No Program Add-On",
+            "B.Tech.",
+            "B.Tech. (Honors)",
+            "B.Tech. (Honors through Research)",
+            "B.Tech. (Honors through Innovation)",
+            "B.Tech. (Honors through Experiential Learning)"
+          ],
+          [
+            "Program Add-On: Specialization",
+            "B.Tech. with Specialization",
+            "B.Tech. (Honors) with Specialization",
+            "B.Tech. (Honors through Research) with Specialization",
+            "B.Tech. (Honors through Innovation) with Specialization",
+            "B.Tech. (Honors through Experiential Learning) with Specialization"
+          ],
+          [
+            "Program Add-On: Minor",
+            "B.Tech. with Minor",
+            "B.Tech. (Honors) with Minor",
+            "B.Tech. (Honors through Research) with Minor",
+            "B.Tech. (Honors through Innovation) with Minor",
+            "B.Tech. (Honors through Experiential Learning) with Minor"
+          ],
+          [
+            "Program Add-On: Double Major",
+            "B.Tech. with Second Major",
+            "B.Tech. (Honors) with Second Major",
+            "B.Tech. (Honors through Research) with Second Major",
+            "B.Tech. (Honors through Innovation) with Second Major",
+            "B.Tech. (Honors through Experiential Learning) with Second Major"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "page_number": 6,
+    "pdf_index": 5,
+    "title": "Registration Process",
+    "sections": [
+      {
+        "heading": "Registration Process - Key Guidelines",
+        "content": "Course Availability: Students are permitted to register only for courses offered in the specific semester of enrollment.\nPrerequisites: Any prerequisite courses must be successfully completed before registering for subsequent courses.\nTimely Registration: Students must register on the designated registration day. KLEF reserves the right to deny late registrations.\nAdd/Drop/Change Period: Students have a one-week window from the start of classes to add a course and two-weeks to drop or change courses.\nCredit Limits:\n- The recommended credit load is 22-24.\n- The maximum credit load per semester is 30.\n- If a student finds the standard load overwhelming, they can opt for deceleration, taking fewer courses now and making up the credits in a future summer semester.\n- Students in honors programs or pursuing a minor may be allowed to take on a heavier load through overloading, subject to eligibility criteria.\nElective Course Availability: KLEF may cancel elective courses with low enrollment within the first week. Students will be able to switch to another elective if they meet its prerequisites.\nRe-registration: If a student wants to improve their grade in a course, they can re-register for it with approval from the Dean of Academics.\nRegistration Cancellation: KLEF can cancel a student's registration for disciplinary reasons or plagiarism.\nTimetable Clashes: Students are responsible for resolving any timetable conflicts. They should contact their Department Year Coordinator immediately if any clashes arise.\nIrregularities: If any irregularities are found in a student's registration later on, KLEF may cancel their registration for a course or even the entire semester."
+      },
+      {
+        "heading": "Registration Flexibilities",
+        "content": "Choice of electives: Students have the flexibility to choose from a diverse set of elective courses that align with their personal interests or career objectives.\nChoice of faculty: Students have the flexibility to choose their preferred faculty members for certain courses, depending on departmental policies and course availability.\nAcceleration & Overloading: Students can accelerate their progress by taking courses from the next semester in advance, or overload by taking more credits than the standard limit. Prior permission from the Dean of Academics is required for either of these.\nDeceleration & Underloading: If students need to lighten their course load, they can decelerate by postponing some courses to the next semester, or underload by taking fewer credits than usual. Students who do not register on time, may also be forced to decelerate to compensate the classwork that they missed due to late registration. In both the cases of deceleration, permission must be sought from Office of Dean Academics through proper channel."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 7,
+    "pdf_index": 6,
+    "title": "Special Purpose Semesters, Summer Term & Course Categories",
+    "sections": [
+      {
+        "heading": "Special Purpose Semesters",
+        "content": "Innovation Semester: An Innovation Semester is a dedicated academic term focused on cultivating a culture of creativity, problem-solving, and entrepreneurial thinking. It provides students with the opportunity to develop innovative solutions to real-world challenges.\nProduct Development Semester: A Product Development Semester is an academic term dedicated to the process of creating new products or improving existing ones. It provides students with hands-on experience in the entire product lifecycle, from ideation to market launch.\nRapid Prototyping Semester: A Rapid Prototyping Semester is an academic term dedicated to the practical application of rapid prototyping techniques to create physical models or prototypes of products or designs. It provides students with hands-on experience in transforming digital designs into tangible objects.\nResearch Semester: A research semester is a dedicated period within an academic program focused on independent research or scholarly inquiry. It provides students with the opportunity to delve deep into a specific research topic or project under the guidance of a faculty mentor."
+      },
+      {
+        "heading": "Summer Term Registration",
+        "content": "The Summer Term is designed to help students catch up or get ahead. Guidelines:\n- Eligibility: Students can register for summer courses if they have backlogs to clear, need to fulfill pre-requisites, or have been approved for acceleration.\n- Credit Limit: The maximum credit load for the summer term is 12.\n- Timetable Clashes: Students should ensure there are no conflicts in their summer course schedule.\n- Attendance & Promotion: The same policies apply as in regular semesters, except that attendance condonation is not available in the summer."
+      },
+      {
+        "heading": "Course Categories",
+        "content": "Humanities, Arts and Social Sciences (HAS): Broadens students' perspectives beyond core areas of study; includes Foreign Language Electives and Management Electives for communication, cultural understanding, and management skills.\nBasic Science Courses (BSC): Covers key courses in Mathematics, Physics, and Chemistry, including Mathematics Electives and Science Electives for problem-solving and analytical skills.\nEngineering Science Courses (ESC): Comprises foundational engineering courses introducing essential principles and methods used in various engineering fields.\nProfessional Core Courses (PCC): Essential courses within each engineering discipline providing foundational knowledge and skills critical to the field."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 8,
+    "pdf_index": 7,
+    "title": "Course Categories (Continued)",
+    "sections": [
+      {
+        "heading": "Course Categories",
+        "content": "Flexi Core Courses (FCC): Offer flexibility within the core curriculum, complementing professional core courses with topics aligned to career goals and personal interests.\nSkill Development Courses (SDC): Practical, hands-on skills enhancing employability and professional capabilities (communication, teamwork, leadership, digital literacy, industry-specific software tools).\nProfessional Elective Courses (PEC): Required to pursue a specific specialization within the field of study; completing designated PECs leads to a degree of specialization.\nProject Research and Internship (PRI): Real-world experience through research projects and internships in industry or academia.\nOpen Elective Courses (OEC): Interdisciplinary courses outside core discipline, available across all university programs.\nValue-Added Courses (VAC): Training leading to globally recognized certifications or specialized skills to enhance employability.\nSocial Immersive Learning (SIL): Informal learning facilitated through the Student Activity Centre where students earn credits by participating in Extension, Social & Outreach, Technology Club, Literary, Hobby & Cultural, Innovation/Incubation/Entrepreneurship, and Health & Well-Being events, evaluated on accumulated points.\nBridge Courses: Address academic gaps and ensure continuity between Basic Sciences, Engineering Sciences, and Professional Courses.\nAudit Courses (AUC): Courses attended without receiving a formal grade or credit towards the degree, chosen for personal enrichment or knowledge outside major."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 9,
+    "pdf_index": 8,
+    "title": "Honors/Minor Course Categories & Degree Award Requirements",
+    "sections": [
+      {
+        "heading": "Course Categories (Honors, Minor & Second Major)",
+        "content": "Honors Flexi Core Courses (HFC): Core courses tailored to specific academic interests and career goals offering advanced content and greater depth in honors programs.\nHonors Through Research Courses (HRC): In-depth research projects as part of the honors curriculum developing research, critical thinking, and analytical skills.\nHonors Through Innovation Courses (HIC): Creativity and innovation within honors programs encouraging cutting-edge technologies, novel solutions, and entrepreneurial activities.\nHonors Through Experiential Learning Courses (HEC): Practical hands-on experiences integrated with academic study through internships, fieldwork, or community projects.\nMinor Degree Courses (MIN): Designated set of courses providing structured understanding of the minor subject complementing the student's major field.\nMinor Skill Development Courses (MSDC): Targeted skill-building opportunities relevant to the minor field focusing on practical and industry-specific competencies.\nSecond Major Flexi Core Courses (SMFC): Flexible core courses meeting requirements of both primary and secondary majors."
+      },
+      {
+        "heading": "Requirements for the award of Degree",
+        "content": "To be eligible for the award of a B.Tech. degree, a student must successfully fulfill the following criteria:\n- Credit Requirements: Earn the minimum number of credits specified in the program structure.\n- Focused Training: Successfully undertake specific training in focused areas: (a) Employment in MNCs, (b) Civil Services, (c) Higher Studies, (d) Research, and (e) Entrepreneurship.\n- Certifications: Successfully complete at least three global certifications or value-added courses in the chosen discipline, along with one in yoga, sports & games, or fine arts. Students opting for an Honors degree are additionally required to complete one more global certification or value-added course in their chosen discipline."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 10,
+    "pdf_index": 9,
+    "title": "Degree Requirements, Multiple Entry & Exit System (MEES), Branch Transfer",
+    "sections": [
+      {
+        "heading": "Requirements for the award of Degree",
+        "content": "- Internships: Complete both a Social Internship and a Technical Internship.\n- Audit Courses: Successfully complete all audit courses outlined in the program structure.\n- Minimum CGPA: Achieve a minimum Cumulative Grade Point Average (CGPA) of 5.25 by the end of the program.\n- Extra Courses: Students with extra courses having 'DT' or 'F' grades can still graduate if they meet all other requirements. However, these courses will be factored into the CGPA calculation.\n- Time Limit: Complete all requirements within a minimum of 8 regular semesters (excluding summer terms) and a maximum of 8 years.\nNote: The student is awarded a B.Tech. (Honors / Specialization / Minor / Double Major) degree based on the chosen academic flexibility, provided they fulfill all the credit and outcome requirements specified for each degree in addition to meeting the regular B.Tech. degree requirements."
+      },
+      {
+        "heading": "Multiple Entry and Exit System",
+        "content": "Multiple Entry and Exit System (MEES) empowers students to make their own academic decisions, allowing them to rejoin studies later. As per NEP guidelines, undergraduate degrees can be three or four years long with multiple entry and exit points aligned with NHEQF:\n- 1st Year (Level 5 - Undergraduate Certificate): Entry: Secondary School Leaving Certificate (Grade 12/Intermediate). Exit: Certificate in Computational Thinking & Engineering Science (40 credits + 4 skill development credits).\n- 2nd Year (Level 6 - Undergraduate Diploma): Entry: Completion of first year with a certificate. Exit: Diploma in the respective discipline (80 credits + 4 skill development credits, with at least 40 credits at Level 6).\n- 3rd Year (Level 7 - Bachelor's Degree): Entry: Completion of two years with a diploma. Exit: Bachelor of Science in the respective discipline (120 credits + 4 skill development credits across Levels 5, 6, and 7).\n- 4th Year (Level 8 - Bachelor's Engineering Degree): Entry: Completion of a three-year B.Sc. degree with a minimum CGPA of 7.5. Exit: B.Tech. degree (minimum 160 credits from Levels 5 to 8).\nNote: Maximum time limit for completion of degree must still be adhered for the award of degree."
+      },
+      {
+        "heading": "Branch Transfer",
+        "content": "A student admitted to a particular Branch of the B.Tech. Program will normally continue studying in that branch until the completion of the program. However, in special cases the KLEF may permit a student to change from one branch to another after the second semester, provided s/he has fulfilled admission requirement for the branch into which the change is requested."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 11,
+    "pdf_index": 10,
+    "title": "Branch Transfer Rules, ABC, Award of Class, Medals & Course Flexibilities",
+    "sections": [
+      {
+        "heading": "Branch Transfer",
+        "content": "Rules governing change of branch:\n(a) Top 1% (based on CGPA until 2nd semester) students will be permitted to change to any branch of their choice within the program discipline.\n(b) Apart from students mentioned in above clause, those who have successfully completed all the first and second semester courses and with CGPA greater than or equal to 8 are also eligible to apply, but the change of Branch in such case is purely at the discretion of the KLEF.\n(c) All changes of Branch will be effective from third semester. Change of branch shall not be permitted thereafter.\n(d) Change of branch once made will be final and binding on the student. No student will be permitted, under any circumstances, to refuse the change of branch offered.\n(e) Students in clause (a) and (b) may be permitted subject to the availability of seats in the desired branch."
+      },
+      {
+        "heading": "Academic Bank of Credits",
+        "content": "ABC helps students digitally store their academic credits from any higher education institute registered under ABC in order to award Certificate/Diploma/Degree/Honors based on credits earned. Credits are stored digitally in the Academic Bank of Credits (ABC) portal, supporting retention for a shelf period and continuation with multiple breakovers. Students may exit due to unforeseen reasons (preferably not mid-academic year) and continue later, within maximum program duration; otherwise they may be issued a Certificate, diploma, degree or honors based on acquired credits for UGC-approved programs."
+      },
+      {
+        "heading": "Award of Class",
+        "content": "A student having cleared all the courses and met all the requirements for the award of degree with:\n- Pass class: CGPA greater than or equal to 5.25 and lesser than 5.75.\n- Second class: CGPA greater than or equal to 5.75 and lesser than 6.75.\n- First class: CGPA greater than or equal to 6.75 and lesser than 7.75.\n- First class with Distinction: CGPA greater than or equal to 7.75, provided the student has cleared all the courses in first attempt and must have fulfilled all the program requirements in program specified minimum years duration."
+      },
+      {
+        "heading": "Award of Medals",
+        "content": "KLEF awards Gold and Silver medals to the top two candidates in each program after successful completion of their study during the Annual Convocation, with constraints:\n- The grade obtained through betterment/supplementary will not be considered for this award.\n- He/She must have obtained first class with distinction for the award of Gold or Silver-medal."
+      },
+      {
+        "heading": "Course Flexibilities",
+        "content": "Regular Mode: Traditional in-person classroom instruction, structured curriculum, traditional assessments, direct interaction with professors and classmates.\nAdvanced Mode: Designed for students seeking a more rigorous academic experience with additional credits, in-depth theoretical studies, research projects, and complex problem-solving evaluations (suitable for honors students)."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 12,
+    "pdf_index": 11,
+    "title": "Course Flexibilities & Attendance Policies",
+    "sections": [
+      {
+        "heading": "Course Flexibilities",
+        "content": "Experiential Mode: Practical learning through real-world projects, lab work, or industry interactions with variable credits and project outcome assessments.\nMOOCs Mode: Massive Open Online Courses (MOOCs) for independent learners such as students engaged in internships or practice school; earn credits via accredited online courses, quizzes, certifications, and institutional evaluations.\nWork-in-lieu Mode: Substitute certain coursework with relevant work experience, internships, or on-the-job training evaluated through performance reports, supervisor evaluations, and reflective essays.\nPeer Learning Mode: Collaborative learning through discussions, group projects, study circles, or mentoring activities evaluated via participation, contributions, and reflective documentation."
+      },
+      {
+        "heading": "Attendance calculation in a course",
+        "content": "Attendance calculation for LTPS: Attendance of a student on a course is calculated based on the credit-weighted average of the student's attendance in each of the LTPS components of the course.\nAttendance start date: Attendance is counted from the class commencement date. However, for transferred or newly admitted students, attendance in their admitted semester is counted from the date of admission."
+      },
+      {
+        "heading": "Attendance requirements leading to promotion",
+        "content": "- Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam.\n- Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester-end exam.\n- Marginal Cases: Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor."
+      },
+      {
+        "heading": "Attendance-based marks",
+        "content": "- Optional Marks: Course coordinators can allocate up to 5% of the total marks for attendance, clearly stated in the course handout and approved by the Dean of Academics through proper channel.\n- Mark Distribution: Marks are awarded based on attendance ranges: 85-88% = 1 mark, 89-91% = 2 marks, and so on. Below 85% results in zero marks, even with condonation.\n- Applicability: Attendance marks, if given, apply to all L-T-P-S components cumulatively, not just the theory part."
+      },
+      {
+        "heading": "Attendance waiver",
+        "content": "Academic Excellence: Students with a CGPA and SGPA of 9.00 or higher in the previous semester can get an attendance waiver for up to three courses in the next semester, with prior approval from the Dean of Academics through proper channel. Students availing this option must demonstrate regular progress in their chosen work or activity, which will be periodically reviewed. Students using the attendance waiver must participate in all assessments and evaluation components without being marked ineligible due to attendance-based regulations."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 13,
+    "pdf_index": 12,
+    "title": "Sports Exemption, Compensatory Attendance, Detention & Assessment",
+    "sections": [
+      {
+        "heading": "Attendance waiver - Sports Representation",
+        "content": "Students officially representing the University at State, National, or International level sports events shall be exempted from mandatory attendance requirements for the duration of their preparation and participation in recognized competitions. Student athletes must submit prior intimation, along with proof of participation and endorsement by the Director of Sports, for verification and academic coordination."
+      },
+      {
+        "heading": "Compensatory (Extra) attendance policy",
+        "content": "- Eligibility: Students representing KLEF in events or participating in co-curricular / extracurricular activities can get compensatory attendance with prior written approval.\n- Limit: Compensation is limited to 10% of total classes per course per semester and doesn't apply to the summer term."
+      },
+      {
+        "heading": "Course-based promotion and detention policy",
+        "content": "- Minimum Attendance: Students must meet the minimum attendance requirement to be promoted in a course. If a student fails to meet this requirement, their grade in the course will be marked as \"DT\", indicating that the student is detained in the course.\n- Next Steps after detention: Student must re-register in a detained course and study it completely by attending the classwork, submitting all assessments, taking all evaluation components."
+      },
+      {
+        "heading": "Eligibility for appearing Sem-End Examination",
+        "content": "A student registered for a course and got promoted is eligible to write the Semester End Examination for that course unless found ineligible due to one or more of the following reasons:\n- Shortfall of attendance.\n- Acts of indiscipline.\n- Withdrawal from a course.\n- Non-payment of examination fees.\n- Without a hall ticket."
+      },
+      {
+        "heading": "Assessment & Evaluation",
+        "content": "The assessment in each theory subject consists of Sem In Exams, in class quizzes/tutorials/home-assignments/Active Learning Methods (continuous assessment) and the Semester End Examination (SEE). Students are advised to refer to the course handout to get more detailed information on assessment.\n- Sem In Examinations and the Semester End Examinations will be conducted as per the Academic Calendar.\n- As per the necessity, the Supplementary examinations will be conducted at the discretion of Dean Academics with the approval of the Vice Chancellor.\n- Students may have to take more than one examination in a day during Sem In exams, Semester End Examinations / Supplementary examinations.\nCollege of Engineering Assessment Weightage Table:\n- Semester-In Evaluation (Weightage in percent) (A): 60%\n- Sem End Examination (Weightage in percent) (B): 40%\n- Minimum requirement for pass percent (A+B): 40%\n- Minimum requirement for pass percent (B): 40%"
+      }
+    ],
+    "tables": [
+      {
+        "name": "Assessment & Evaluation Weightage",
+        "headers": [
+          "College / School Name",
+          "Semester-In Evaluation (Weightage in percent) (A)",
+          "Sem End Examination (Weightage in percent) (B)",
+          "Minimum Pass % (A+B)",
+          "Minimum Pass % (B)"
+        ],
+        "rows": [
+          [
+            "College of Engineering",
+            "60",
+            "40",
+            "40",
+            "40"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "page_number": 14,
+    "pdf_index": 13,
+    "title": "Semester-In Evaluation & Semester-End Evaluation",
+    "sections": [
+      {
+        "heading": "Semester-In Evaluation",
+        "content": "Guidelines for Semester In evaluation:\n- The process of evaluation is continuous throughout the semester.\n- The distribution of marks for Semester In evaluation is 60 percent of aggregate marks of the course.\n- The distribution of weightage for various evaluation components are decided and notified by the course coordinator through the course handout after approval by the Dean Academics, prior to the beginning of the semester.\n- In order to maintain transparency in evaluation, answer scripts are shown to the students for verification, within one week of conduct of exam. If there is any discrepancy in evaluation, the student can request the course coordinator to re-evaluate.\n- The solution key and scheme of evaluation for all examinations are displayed by the Course Coordinator in the appropriate web portal of the course, on the day of the conduct of examination.\n- In case the student is unable to appear for any evaluation component owing to hospitalization, participation in extra/co-curricular activities representing KLEF/state/country, the Dean Academics can permit to conduct re-examination for such students.\n- In case a student has missed any of the two in semester evaluations, s/he is eligible for and will be provided with an opportunity of appearing for re-examination.\n- The pattern and duration of such examination are decided and notified by the Course Coordinator through the Course handout, after approval from the Dean Academic.\n- To maintain transparency in evaluation, answer scripts are shown to the students for verification. If there is any discrepancy in evaluation, the student can request the Controller of Examinations to re-evaluate.\n- If a student earns F grade in any of the courses of a semester, an instant supplementary exam (for only Semester End Exam component) will be provided within a fortnight of the declaration of the results."
+      },
+      {
+        "heading": "Semester-End Evaluation",
+        "content": "Guidelines for End Semester evaluation:\n- Typically includes a variety of components such as Sem End Exams, projects, presentations, or practical assessments, skill assessments as detailed in the course handout.\n- Each component is evaluated based on the criteria outlined in the course handout.\n- Distribution of weightage for various evaluation components is decided and notified by the course coordinator through the course handout after approval by the Dean Academics, prior to the beginning of the semester.\n- To pass in a course, student must meet or exceed the minimum passing marks specified for each end semester summative assessment component mentioned in the course handout.\n- The key and scheme of evaluation for all examinations are displayed by the Course Coordinator in the appropriate web portal of the course, on the day of the conduct of examination.\n- In case the student is unable to appear for any Sem end summative evaluation component owing to hospitalization or participation in extra/co-curricular activities representing KLEF/state/country, student can request for re-examination by taking prior permission from Dean Academics.\n- If a student earns F grade in any of the courses of a semester, an instant supplementary exam (for only Semester End Exam component) will be provided within a fortnight of the declaration of the results."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 15,
+    "pdf_index": 14,
+    "title": "Absence in Assessment, Make-up, Remedial Exams & Project Courses",
+    "sections": [
+      {
+        "heading": "Absence in Assessment and Examination",
+        "content": "If a student misses a formative assessment component (quizzes, assignments, etc.) due to illness or other valid reasons, no retakes will be permitted, and a score of zero will be recorded. However, in cases of an excused absence, the instructor may allow the student to retake the assessment, subject to written approval from both the Principal and the relevant Head of Department."
+      },
+      {
+        "heading": "Make-up Exams",
+        "content": "A student's absence from Semester In or Semester End Exams will only be considered for a make-up exam under:\n- Pre-approved participation in university/state/national/international co-curricular or extracurricular activities.\n- Illness or medical emergencies resulting in hospitalization, with a doctor's certification explicitly stating the student's inability to attend the exam within the designated period.\n- Death of an immediate family member."
+      },
+      {
+        "heading": "Remedial Exams",
+        "content": "- Remedial exams are conducted for students who score less than 60% on Semester In Exam I and have attended at least 85% of the remedial classes.\n- For courses without remedial classes, no remedial exam will be scheduled.\n- If a student does not take or scores less than 60% on Semester In Exam I, they must attend remedial classes and maintain a minimum 85% attendance to be eligible for the remedial exam. The remedial exam score will then be considered.\n- The number of remedial classes will be 33% of the regular classes held prior to Semester In Exam I. However, there are no remedial exams for Semester In Exam II or laboratory exams."
+      },
+      {
+        "heading": "Remedial Classes Policy",
+        "content": "Recommended students:\n- Students who did not attend or obtain a minimum of 60 percent marks in the Sem In Exam 1.\n- Students for whom CO1/CO2 is (are) not attained in Sem In Exam 1.\n- Any other student may also be permitted as per the discretion of the principal.\nGuidelines:\n- Conducted usually one or two weeks post conclusion of Sem In Exam 1.\n- Number of remedial classes shall be 33 percent of regular classes held till Sem In Exam I.\n- Remedial classes MUST NOT be scheduled during regular class work hours."
+      },
+      {
+        "heading": "Assessment of Project/Research based Courses",
+        "content": "- All project or research-based subjects must have a defined time limit for completion.\n- Specific time limits and schedules for monitoring and evaluation will be announced each term.\n- The final project report, after getting the plagiarism certificate, only will be considered and evaluated by the panel of examiners.\n- Student project reports must follow the guidelines prescribed by the office of Dean Academics."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 16,
+    "pdf_index": 15,
+    "title": "Grading Process (Absolute & Relative Grading Tables)",
+    "sections": [
+      {
+        "heading": "Grading Process",
+        "content": "At the end of all evaluation components based on the performance of the student, each student is awarded based on absolute/relative grading system. Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25. Choice of grading system is decided by the Course Coordinator with due approval of Dean Academics and is specified in the course handout."
+      },
+      {
+        "heading": "Absolute Grading",
+        "content": "The list of absolute grades and its connotation:\n- Outstanding: Letter Grade O, Grade Point 10, Percentage of marks 90 - 100.\n- Excellent: Letter Grade A+, Grade Point 9, Percentage of marks 80 - 89.\n- Very Good: Letter Grade A, Grade Point 8, Percentage of marks 70 - 79.\n- Good: Letter Grade B+, Grade Point 7, Percentage of marks 60 - 69.\n- Above Average: Letter Grade B, Grade Point 6, Percentage of marks 50 - 59.\n- Average: Letter Grade C, Grade Point 5, Percentage of marks 46 - 49.\n- Pass: Letter Grade P, Grade Point 4, Percentage of marks 40 - 45.\n- Fail: Letter Grade F, Grade Point 0, Percentage of marks 0 - 39.\n- Absent: Letter Grade AB, Grade Point 0, Percentage of marks Absent."
+      },
+      {
+        "heading": "Relative Grading",
+        "content": "Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25.\nGrades and calculations:\n- O (Grade Point 10): total marks >= 90% and total marks >= mean + 1.50σ\n- A+ (Grade Point 9): μ + 0.50σ <= total marks < μ + 1.50σ\n- A (Grade Point 8): μ <= total marks < μ + 0.50σ\n- B+ (Grade Point 7): μ - 0.50σ <= total marks < μ\n- B (Grade Point 6): μ - 1.00σ <= total marks < μ - 0.50σ\n- C (Grade Point 5): μ - 1.25σ <= total marks < μ - 1.00σ\n- P (Grade Point 4): μ - 1.50σ <= total marks < μ - 1.25σ or >= 40\n- F (Grade Point 0): total marks < μ - 1.50σ or total marks <= 39\n- AB (Grade Point 0): Absent\nNote: μ is the mean mark of the class excluding the marks of those students who scored greater than or equal 90 percent and less than or equal 40 percent after rounding the percentages to the next highest integer. σ is the standard deviation of the marks."
+      }
+    ],
+    "tables": [
+      {
+        "name": "Absolute Grading",
+        "headers": [
+          "Performance",
+          "Letter Grade",
+          "Grade Point",
+          "Percentage of marks"
+        ],
+        "rows": [
+          [
+            "Outstanding",
+            "O",
+            "10",
+            "90 - 100"
+          ],
+          [
+            "Excellent",
+            "A+",
+            "9",
+            "80 - 89"
+          ],
+          [
+            "Very Good",
+            "A",
+            "8",
+            "70 - 79"
+          ],
+          [
+            "Good",
+            "B+",
+            "7",
+            "60 - 69"
+          ],
+          [
+            "Above Average",
+            "B",
+            "6",
+            "50 - 59"
+          ],
+          [
+            "Average",
+            "C",
+            "5",
+            "46 - 49"
+          ],
+          [
+            "Pass",
+            "P",
+            "4",
+            "40 - 45"
+          ],
+          [
+            "Fail",
+            "F",
+            "0",
+            "0 - 39"
+          ],
+          [
+            "Absent",
+            "AB",
+            "0",
+            "Absent"
+          ]
+        ]
+      },
+      {
+        "name": "Relative Grading",
+        "headers": [
+          "Letter Grade",
+          "Grade Point",
+          "Grade Calculation"
+        ],
+        "rows": [
+          [
+            "O",
+            "10",
+            "total marks >= 90% and total marks >= mean + 1.50σ"
+          ],
+          [
+            "A+",
+            "9",
+            "μ+0.50σ <= total marks < μ+1.50σ"
+          ],
+          [
+            "A",
+            "8",
+            "μ <= total marks < μ+0.50σ"
+          ],
+          [
+            "B+",
+            "7",
+            "μ-0.50σ <= total marks < μ"
+          ],
+          [
+            "B",
+            "6",
+            "μ-1.00σ <= total marks < μ-0.50σ"
+          ],
+          [
+            "C",
+            "5",
+            "μ-1.25σ <= total marks < μ-1.00σ"
+          ],
+          [
+            "P",
+            "4",
+            "μ-1.50σ <= total marks < μ-1.25σ or >=40"
+          ],
+          [
+            "F",
+            "0",
+            "total marks < μ-1.50σ or total marks <=39"
+          ],
+          [
+            "AB",
+            "0",
+            "Absent"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "page_number": 17,
+    "pdf_index": 16,
+    "title": "Course Handout, Betterment & Supplementary",
+    "sections": [
+      {
+        "heading": "Course handout",
+        "content": "A course handout is a document that provides essential information about a specific course. It acts like a roadmap guiding expectations, assignments, and grading criteria.\nSignificance: Clarity and Organization, Expectations, Grading, Resources.\nExpectations from the course handout: Course Description, Learning Outcomes, Instructor Information, Course Schedule, Required Materials, Assessment Methods, Assignment Guidelines.\nEffective use: Refer to it regularly, highlight key points, ask questions during class or office hours."
+      },
+      {
+        "heading": "Betterment",
+        "content": "- A student may reappear for the semester-end examination for betterment, only in the theory part of a course to improve their grade, provided that the student has passed the course, his/her CGPA is less than or equal to 6.75 and the grade in the respective course is equal to or lower than a 'C'. In case of reappearing for a course, the best of the two grades will be considered.\n- A student may re-register for any course in any semester during the program to improve their grade if the current grade in the course is lower than 'B+', with the approval of the Dean Academics and in accordance with academic regulations.\n- A student cannot reappear for the semester-end examination in courses with an L-T-P-S structure such as 0-0-X-X, 0-0-X-0, 0-0-0-X, Social Internship, Technical Internship, Seminar, Term Paper, Project, Capstone Project, Practice School, Industrial Internship.\n- A student is not eligible for the award of a Degree with Honors if they opt for the betterment option."
+      },
+      {
+        "heading": "Supplementary",
+        "content": "- A student is eligible for a supplementary exam if they don't meet the minimum passing marks for a course or if they fail any component of the end-of-semester assessments listed in the course handout.\n- If a student has failed courses from a previous odd semester that are not offered in the current semester, the supplementary exams for those courses will be scheduled for the summer supply."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 18,
+    "pdf_index": 17,
+    "title": "Supplementary (Continued), Revaluation & Credit Transfer",
+    "sections": [
+      {
+        "heading": "Supplementary",
+        "content": "- As per the end semester assessment components listed in the course handout (i.e. end semester summative), if a student fails any component, they are eligible for a supplementary exam. Only the component(s) student failed will be considered for this supplementary attempt, though in some cases, you might be allowed to retake all components to improve your marks.\n- In cases where there is a clash between supplementary exams and other scheduled exams, students may take the supplementary exams during the summer supply.\n- If a student fails any of the end-of-semester examinations in an even semester, supplementary exams will be scheduled either within one month after the release of the results (i.e. summer supply) or during the summer term.\n- Student must register for supplementary exams within a specified period after the results are declared.\n- Student may be required to pay a supplementary exam fee. Details will be provided along with the supplementary exam notification.\n- A student is not eligible for the award of a degree with first class with Distinction, if they opt for the Supplementary option."
+      },
+      {
+        "heading": "Revaluation",
+        "content": "Students desirous of seeing their Semester End Examination answer scripts have to apply online to the COE for the same within the timeframe as declared by the COE by paying the prescribed fee through ERP.\n- There is no provision for re-evaluation in case of Lab/Practical/skilling exams, project, viva voce exam or seminar / design / mini project courses.\n- The final grades awarded to each course shall be announced by the COE and made available through the website/notice boards."
+      },
+      {
+        "heading": "Credit Transfer",
+        "content": "Credit transfer between KLEF and other Institution: Permitted only for undergraduate program.\nFrom KLEF to other institutions: KLEF has signed MOU with the institution; after seeking transfer from KLEF a student can return after a semester or year and equivalent credits shall be awarded based on courses done.\nFrom another institution to KLEF: Equivalent credits will be assigned based on courses studied. To determine equivalent credits on a 10-point scale at KLEF, the number of credits of the course is multiplied by the equivalent grade point of the previous institution and then divided by the number of credits of the corresponding course at KLEF. If a course from the previous institution has zero credits and no grade assigned, the student must sit for the final examination for the equivalent course at KLEF."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 19,
+    "pdf_index": 18,
+    "title": "Credit Transfer, MOOCs, Promotion Policy & Counselling Procedure",
+    "sections": [
+      {
+        "heading": "Credit Transfer (Continued)",
+        "content": "- A transfer student seeking improvement in any course can take the final examination at KLEF, where the grade received at KLEF becomes the final grade recorded on their grade sheets.\n- Transfer students must stick to the rules and regulations of KLEF.\n- To graduate from KLEF, a student must study at least half of the minimum duration prescribed for a program at KLEF."
+      },
+      {
+        "heading": "Credit Transfer Through MOOCs",
+        "content": "- Undergraduate students can get credits for MOOCs courses recommended by KLEF up to a maximum of 20% of their minimum credits required for graduation. Discretion of allocation lies with the office of the Dean Academics.\n- A student may also be permitted to obtain 20 credits through MOOCs in addition to the minimum credits required for graduation. These 20 credits can also be utilized to acquire a Minor degree or an Honors degree if pronounced equivalent by the office of the Dean Academics. Additional credits through MOOCs for CGPA/Minor/Honors must be approved by Dean Academics prior to enrollment.\n- Students acquiring additional credits for Honors/Minor degree must adhere to rules governing the award of the respective degree; otherwise, a student applying for registering into additional credits through MOOCs must possess a minimum CGPA of 7.5 till that semester."
+      },
+      {
+        "heading": "Semester Promotion policy",
+        "content": "Promotion is only course-based. Semester-based promotion is not applicable for B.Tech. students."
+      },
+      {
+        "heading": "Counselling procedure",
+        "content": "KLEF implements a comprehensive Mentor-Mentee Scheme and establishes the Central Academic Counselling Board (CACB) to address academic, career, and student-psychological issues. Each student is assigned a faculty mentor as guide, counselor, and advocate. Primary objectives: support academic growth, personal development, and psychological well-being; offer career counselling; provide psychological counselling in a safe space; provide tailored academic counselling."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 20,
+    "pdf_index": 19,
+    "title": "Academic, Career & Psychological Counselling",
+    "sections": [
+      {
+        "heading": "Academic Counselling",
+        "content": "Mentors oversee: providing guidance during academic registration sessions; monitoring attendance and addressing attendance-related concerns; communicating attendance and marks information to parents/guardians; addressing concerns related to backlogs and providing advice; advising on domain specializations and academic flexibilities; assisting students in exploring study abroad opportunities; conducting student and parent meetings to address academic concerns."
+      },
+      {
+        "heading": "Career Counselling",
+        "content": "Mentors oversee: recommending technical skilling courses and certificate programs; facilitating internship opportunities and competitive exam preparations; guiding students through term papers, projects, hackathons, and coding challenges; providing information on higher education options and entrance exams; encouraging entrepreneurship awareness and guiding start-ups initiatives; assisting students in preparing for placements and future career goals; conducting student and parent meetings to discuss career aspirations."
+      },
+      {
+        "heading": "Psychological Counselling",
+        "content": "Mentors oversee: providing guidance on time management and classroom activities; addressing anti-ragging issues and promoting a positive attitude; providing support for managing mental stress and promoting well-being; addressing hostel, room, home, and food-related concerns; conducting student and parent meetings to address personal well-being."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 21,
+    "pdf_index": 20,
+    "title": "Mentor-Mentee Allocation, ACB, Rustication & Malpractice Clauses 1–3",
+    "sections": [
+      {
+        "heading": "Mentor-Mentee allocation",
+        "content": "- Department Academic Counselling Board (DACB) assigns approximately 20 students to each faculty member as mentor.\n- First year engineering students: faculty members from Fresh Engineering Department (FED) act as counsellors/mentors. From second year onwards: faculty from respective parent departments continue until course completion.\n- Mentors maintain detailed records in ERP every fortnight for both students and parents; provide updates to parents via phone calls, SMS, WhatsApp, and Telegram; reflect updates in DACB monthly reports and CACB semester reports."
+      },
+      {
+        "heading": "Academic Counselling Board",
+        "content": "Constituted by Dean Academics (Chairman, Convener, Principal/Director, HOD, Professor/Associate Professor). A student is placed under ACB if:\n- Has CGPA of less than 6.00.\n- Has F grade or Detained in multiple courses.\nFirst level of counselling is by Mentor and HoD followed by ACB; list forwarded to Office of Dean Academics. Students undergoing ACB may be allowed to register only for a few courses based on ACB recommendation."
+      },
+      {
+        "heading": "Rustication policy",
+        "content": "A student may be rusticated from the KLEF on disciplinary grounds, based on the recommendations of any empowered committee, by the Vice Chancellor."
+      },
+      {
+        "heading": "Malpractice penalty policy",
+        "content": "Actions constituting malpractice during examinations:\nClause 1: Possession of unauthorized material in the examination hall (e.g., paper, notebooks, programmable calculators, cell phones, or any material related to the exam subject), including any marks on the candidate's body that could be used as an aid.\nPenalty: Immediate expulsion from the examination hall, without cancelling the paper.\nClause 2: a) Providing or receiving assistance, or communicating with others via oral means, body language, or electronic devices, inside or outside the exam hall. b) Smuggling in or out answer sheets, additional sheets, or arranging to send out the question paper or answer sheets during or after the exam. c) Using objectionable or offensive language in the answer paper or in communication with examiners, or attempting to influence examiners to award passing marks. d) Exchanging answer scripts or additional sheets in the examination hall.\nPenalty: Expulsion from the examination hall and cancellation of the comprehensive examination performance in that subject only of all the candidates involved. In case of an outsider, he will be handed over to the police and a case is registered against him.\nClause 3: Copying from any unauthorized material (e.g., paper, books, programmable calculators, palm computers) during the exam."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 22,
+    "pdf_index": 21,
+    "title": "Malpractice Penalties (Clauses 3–8) & Plagiarism Penalty Policy",
+    "sections": [
+      {
+        "heading": "Malpractice penalty policy",
+        "content": "Clause 3 Penalty (Copying from any unauthorized material during the exam): Expulsion from the examination hall, cancellation of the exam performance in that subject, and a fine of Rs. 1000.\nClause 4: a) Taking the answer script outside the exam hall, tearing the script or any part of it inside or outside the hall. b) Appearing for the exam in a drunken condition.\nPenalty: Expulsion from the examination hall and cancellation of comprehensive examination performance in that subject and all the other subjects the candidate has already appeared including practical examinations and project work and shall not be permitted for the remaining comprehensive examinations of the subjects of that semester/year.\nClause 5: a) Disobeying examination authorities, creating disturbances, organizing or instigating a walk-out, threatening or assaulting officials, or damaging property inside or outside the exam hall. b) Possession of any lethal weapon or firearm in the examination hall.\nPenalty: Expulsion from the examination hall and cancellation of exam performance in all subjects. The student will be debarred from future exams and may forfeit their seat. Outsiders will be handed over to the police.\nClause 6: Impersonation during the examination.\nPenalty: Both the impersonator and the original candidate will be expelled from the exam hall. The original candidate's performance will be cancelled in all subjects, including practical and project work, and they will be barred from exams for two consecutive semesters. Continuation in the course is subject to academic regulations. The impersonator (if an outsider) will be handed over to the police.\nClause 7: Repeated offenses.\nPenalty: For a second offense, the candidate will face expulsion from the exam hall and cancellation of all exam performances for that term, with a fine of Rs. 1000. Repeated academic dishonesty may result in the issuance of a transfer certificate (TC).\nClause 8: Any other form of malpractice not specified.\nPenalty: Punishment will be determined by the Examination Malpractice Committee and approved by the Vice-Chancellor."
+      },
+      {
+        "heading": "Plagiarism Penalty Policy",
+        "content": "The university enforces a strict zero-tolerance policy regarding plagiarism:\nFirst Offense:\n- Minor Plagiarism (e.g., improper citation, small portions of copied work): Warning and required to resubmit with proper citations; marks may be reduced up to 50%.\n- Major Plagiarism (e.g., copying significant portions, submitting another person's work): Assignment receives grade of zero; may require mandatory workshop on academic integrity.\nSecond Offense: Zero for the assignment, official letter of reprimand placed in student's record, and placed on academic probation.\nThird Offense: Suspension from the university for one academic term; permanent record of academic misconduct in student's academic file."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 23,
+    "pdf_index": 22,
+    "title": "Plagiarism Repeated Violations & Terminology (A–C)",
+    "sections": [
+      {
+        "heading": "Plagiarism Penalty Policy - Repeated Violations",
+        "content": "Further violations after the third offense may lead to expulsion from the university. In cases of group work, if plagiarism is identified, all group members will be held equally accountable unless it can be demonstrated that the act of plagiarism was isolated to specific individuals."
+      },
+      {
+        "heading": "Terminology",
+        "content": "Absolute Grading: Assigning grades based on predetermined criteria or standards rather than comparing student performance to other students in the class.\nAcademic Bank of Credits (ABC): Government of India initiative; digital platform storing academic credits earned by a student throughout their educational journey.\nAcademic Council: Highest academic body of the University responsible for maintenance of standards of instruction, education and examination per UGC regulations.\nAcademic Year: Two consecutive regular semesters i.e., Odd and Even semesters.\nAcceleration: Student's ability to progress through their academic program at a faster pace than traditional timelines.\nAttendance: Record of a student's presence or absence in educational institutions.\nAudited Course: Zero-credit course with a \"Satisfactory\" or \"Unsatisfactory\" grade.\nBacklog Course: A course where student obtained 'F' grade or detained in the course.\nBasic Sciences: Foundational courses in Mathematics, Physics, Chemistry, Biology etc.\nBetterment: Way to improve student's grade in any course(s) by either (a) re-appearing or (b) re-registering for the course.\nBoard of Studies (BOS): Authority constituted by Vice Chancellor for each department responsible for curriculum design and update.\nBranch of Study: A branch of knowledge, area of study or specific program.\nBridge Courses: Zero-credit courses requiring \"Satisfactory\" result to bridge continuity among Basic sciences, Engineering Sciences, and professional courses.\nCapstone Project: Culminating academic experience typically in final year integrating knowledge and skills.\nCertificate course: Mandatory non-credited course for hands-on expertise and skills.\nChange of Branch: Transfer from one's branch of study to another.\nCompulsory course: Course required to be undertaken for award of degree.\nCourse: A subject offered by the University for learning in a particular semester."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 24,
+    "pdf_index": 23,
+    "title": "Terminology (C–E)",
+    "sections": [
+      {
+        "heading": "Terminology",
+        "content": "Course Handout: Complete plan of the course containing title, code, pre-requisite, credit structure, instructors, objectives, rationale, Course Outcomes, syllabus, textbooks, delivery plan, evaluation method, chamber consultation hour, and notices.\nCourse Outcomes: Essential skills acquired by every student through a course.\nCourse Withdrawal: Dropping a course within the first two weeks of odd or even semester (different for summer sessions); substitute option within 5 working days from withdrawal date.\nCredit: Unit giving weight to value, level or time requirements based on weekly 'Contact Hours'.\nCredit point: Product of grade point and number of credits for a course.\nCredit Transfer: Procedure of granting credit(s) for course(s) undertaken at another institution.\nCumulative Grade Point Average (CGPA): Ratio of total credit points secured in various courses in all semesters to the sum of total credits of all courses in all semesters, expressed up to two decimal places.\nCurriculum: Standards-based sequence of planned experiences.\nDeceleration: Decision to reduce course load or extend time taken to complete a degree program.\nDegree: Eligibility after fulfilling all Program requirements.\nDegree Requirements: Specific courses, credits, and academic standards to earn a degree.\nDegree with Specialization: Fulfilling discipline requirements plus specified Professional elective courses in a specialized area.\nDepartment: Academic entity conducting curricular and co-curricular activities.\nDesigning Your Own Degree: Empowering students to create a customized educational path.\nDissertation: Substantial piece of original research written and defended for a degree.\nDetention in a course: Student who does not obtain minimum prescribed marks in continuous in-semester evaluation and/or minimum prescribed attendance shall be detained.\nDouble Major Degree: Specializing in two academic fields while earning a single bachelor's degree.\nDropping from the Semester: Written request in prescribed format before commencement of the semester.\nEnd-semester Evaluation: Summative assessment at the conclusion of an academic term.\nElective Course: Course chosen from a set (Professional, Open, Management, Humanities Elective)."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 25,
+    "pdf_index": 24,
+    "title": "Terminology (E–M)",
+    "sections": [
+      {
+        "heading": "Terminology",
+        "content": "Engineering Sciences: Basic evolutionary engineering courses (Engineering Mechanics, Data structures, Network Theory, Signal Analysis).\nEPICS: Engineering Projects in Community Service.\nEvaluation: Judging academic work through continuous in-semester assessment and semester end examinations.\nExperiential Learning: Learning by doing outside traditional classroom setting.\nFlexi-Core course: Elective/optional course offering flexibility within degree program.\nFormative Assessment: Ongoing evaluation to inform instruction and facilitate learning.\nFlipped Learning: New content outside class via video/readings; interactive problem-solving in class.\nGrade: Index of performance denoted by alphabets.\nGrade Point: Numerical weight allotted to each letter grade on a 10-point scale.\nGrade Point Average (GPA): Average of numerical equivalents of letter grades considering credit hours.\nHonors Degree: Fulfilling program requirements plus specified additional courses within the same program.\nHumanities, Arts and Social Sciences (HAS): Humanities, arts and social sciences disciplines.\nIndustrial Training: Training undergone in a company/firm.\nIndustrial Visit: Visit to a company/firm per academic requirement.\nInternship: Temporary work experience offered by an organization.\nIn-Semester Evaluation: Summative assessments during a course.\nInduction Courses: Minimum 3 weeks with \"Satisfactory\" result prior to registering into 1st Semester.\nInnovation Semester: Academic term focused on creativity, problem-solving, entrepreneurial thinking.\nLecture: Formal instructional session to a large group.\nMake-up Test: Additional test scheduled on a date other than originally scheduled.\nMalpractice: Academic dishonesty or misconduct during examinations or coursework."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 26,
+    "pdf_index": 25,
+    "title": "Terminology (M–R)",
+    "sections": [
+      {
+        "heading": "Terminology",
+        "content": "Management elective: Develops managerial and entrepreneurial skills.\nMinor Degree: Fulfilling discipline requirements plus specified courses from another discipline.\nMultiple Entry and Multiple Exit (MEME): Framework allowing enter and exit at various stages.\nNational Education Policy (NEP): NEP 2020 comprehensive framework transforming India's Education System.\nNHEQF: National Higher Education Qualifications Framework standardizing Indian higher education qualifications.\nOpen Elective: Interdisciplinary course offered across University for all Programs.\nOverloading: Registering for more credits than normally prescribed.\nPeer Learning: Collaborative learning sharing knowledge, skills, experiences among peers.\nPractical: Hands-on laboratory/real-world session.\nPractice School: Full semester in a professional location solving real-world problems.\nPre-requisite: Knowledge/course required for registration into higher level course.\nProduct Development Semester: Dedicated term creating new products or improving existing ones.\nProfessional Core: Essential constituents of each engineering discipline.\nProfessional Elective: Discipline-centric elective leading to specialization.\nProgram: Set of courses offered by Department with stipulated minimum credits.\nProgram Educational Objectives: Broad career, professional, personal goals.\nProgram Outcome (PO): Statements of what students know, understand, and can do upon completing program.\nProject: Credit-based final-year research or design course.\nProject-Based Learning (PBL): Active engagement in real-world meaningful projects.\nRapid Prototyping Semester: Practical rapid prototyping creating physical models/designs.\nRegistration: Process of enrolling into courses in a semester/term."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 27,
+    "pdf_index": 26,
+    "title": "Terminology (R–V)",
+    "sections": [
+      {
+        "heading": "Terminology",
+        "content": "Re-Registration: Students detained due to attendance or marks criteria given a chance to re-register and complete during summer term.\nRelative Grading: Assigning grades based on performance compared to the rest of the class.\nRemedial Exam: Assessment designed to identify areas of weakness after performing poorly on a regular assessment.\nResearch Project: Systematic investigation answering a specific question.\nResearch Semester: Dedicated period focused on independent research or scholarly inquiry.\nResearch Seminar: Formal academic gathering presenting ongoing research.\nSelf-learning: Acquiring knowledge independently without formal instruction.\nSemester: Period of study consisting of 15+1 weeks of academic work (~90 working days including exam and prep holidays). Odd semester normally starts July; even semester December.\nSemester End Examinations: Examination conducted at the end of a course of study.\nSkilling: Developing specific practical abilities, knowledge, and competencies.\nSocial Immersive Learning (SIL): Pedagogical approach combining social interaction with immersive technologies.\nSocial Service: Activity promoting social awareness and societal well-being.\nStudent Outcomes: Essential skill sets in employability, entrepreneurial, social, and behavioral areas.\nSubstitution of Elective course: Replacing an elective with another elective.\nSummative Assessment: Evaluation at the end of a learning period.\nSummer term: Term from May to July; not a student's right, offered at University discretion.\nSupplementary: Reappear only in semester end examination for Theory component of a course.\nTerm paper: Original credit-based written research report.\nTutorial: Small group session for personalized guidance, discussions, problem-solving.\nUnder-loading: Registering for fewer credits than normally prescribed.\nValue-Added Courses: Courses leading to global certification and exclusively for employability."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 28,
+    "pdf_index": 27,
+    "title": "FAQs",
+    "sections": [
+      {
+        "heading": "FAQs",
+        "content": "Q: What is the Choice-Based Credit System (CBCS) and how does it work?\nA: CBCS allows student to choose courses from various categories based on your interests and career goals. Each course has a credit value assigned to it, and you need to earn a minimum number of credits in each category and in total to complete your program.\nQ: Can I choose electives based on my interests?\nA: Yes, student has the flexibility to choose electives that align with your personal interests and career objectives.\nQ: Can I choose my preferred faculty members for certain courses?\nA: During registrations prior to commencement of each semester, if a course is offered for multiple sections and if multiple faculty are teaching the same course, you will then have a choice of selecting the section being taught by that faculty under whom you wish to study.\nQ: When and how do I register for courses?\nA: Student must register for courses on the designated registration day. There is a one-week window for adding courses and a two-week window for dropping or changing them.\nQ: Can I get an attendance waiver?\nA: Students with a CGPA and SGPA of 9.00 or higher in the previous semester can get an attendance waiver for up to three courses with prior approval.\nQ: What is the minimum attendance requirement for promotion?\nA: 85% attendance is required for course promotion and appearing for the semester-end exam.\nQ: Can I transfer to a different branch?\nA: Under special circumstances, you may be permitted to transfer branches after the second semester based on your CGPA and seat availability.\nQ: Can I pursue a minor degree?\nA: Yes, any student can pursue a minor degree by completing a specified set of courses from another discipline.\nQ: Can I study some semesters in abroad?\nA: KLEF University may have exchange programs or partnerships with foreign universities, allowing you to study abroad for a semester or year.\nQ: Are there any extracurricular activities or clubs available?\nA: Yes, KLEF offers various extracurricular activities and clubs, such as sports, cultural events, and student organizations.\nQ: What happens if I have less than 85% attendance?\nA: Upto 75% attendance, student may be eligible for condonation or marginal case consideration, but need to provide proper documentation and may be subject to fees. But falling below 75% will make you detain in the course.\nQ: What happens if I detain a course?\nA: Student who detained in a course must re-register for the course and study it again in summer term. If the detained course is not offered by the department, then the student can study other equivalent course from the same category upon taking approval from office of Dean Academics.\nQ: What is ABC?\nA: ABC enables you to digitally store your earned credits and potentially use them towards future studies at other institutions."
+      }
+    ],
+    "tables": []
+  },
+  {
+    "page_number": 29,
+    "pdf_index": 28,
+    "title": "FAQs (Continued)",
+    "sections": [
+      {
+        "heading": "FAQs",
+        "content": "Q: Can I accelerate or decelerate my studies?\nA: Students are generally recommended to register for 20 to 24 credits in each semester. Students who cannot cope up with such load, may consult their counsellor and Head of the Department to register in lower number of credits. This process is called \"Deceleration\". Students who do not register on time, may also be forced to decelerate to compensate the classwork that they missed due to late registration. In both the cases of deceleration, permission must be sought from Office of Dean Academics through proper channel. On the contrary, Students who wish to accelerate can register for upto 30 credits by selecting courses that are usually offered in later semesters and complete them in advance. Students may also use the optional Summer Term for accelerating courses upto 12 credits. Similarly, a student may also register for credits lower than prescribed, however, you'll need approval from the Dean of Academics.\nQ: Will I get my degree upon acquiring all the required credits?\nA: Apart from fulfilling the total credit requirement, it is required to fulfill category and sub-category wise credit requirements and outcome requirements (which are clearly mentioned in the degree-wise credit requirements section) to be eligible for award of specific degree.\nQ: Can I register for a course without promoting in its pre-requisite course?\nA: No, student must promote in the pre-requisite course in order to register for a course having pre-requisite."
+      }
+    ],
+    "tables": []
+  }
+]

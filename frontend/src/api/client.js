@@ -1,0 +1,153 @@
+const API_BASE = '/api';
+
+export function getWorkspaceId() {
+  try {
+    let ws = localStorage.getItem('kanora_workspace_id');
+    if (!ws) {
+      ws = `ws_${Math.random().toString(36).slice(2, 10)}${Date.now().toString(36).slice(-4)}`;
+      localStorage.setItem('kanora_workspace_id', ws);
+    }
+    return ws;
+  } catch {
+    return 'default';
+  }
+}
+
+async function request(path, options = {}) {
+  const isForm = options.body instanceof FormData;
+  const headers = {
+    'X-Workspace-Id': getWorkspaceId(),
+    ...(isForm ? {} : { 'Content-Type': 'application/json' }),
+    ...(options.headers || {}),
+  };
+  const res = await fetch(`${API_BASE}${path}`, { ...options, headers });
+  if (!res.ok) {
+    let message = `Request failed (${res.status})`;
+    try {
+      const err = await res.json();
+      message = err.detail || message;
+    } catch {
+      // ignore parse error
+    }
+    throw new Error(message);
+  }
+  return res.json();
+}
+
+async function downloadBlob(path, options = {}, fallbackFilename = 'download') {
+  const isForm = options.body instanceof FormData;
+  const headers = {
+    'X-Workspace-Id': getWorkspaceId(),
+    ...(isForm ? {} : { 'Content-Type': 'application/json' }),
+    ...(options.headers || {}),
+  };
+  const res = await fetch(`${API_BASE}${path}`, { ...options, headers });
+  if (!res.ok) {
+    let message = `Download failed (${res.status})`;
+    try {
+      const err = await res.json();
+      message = err.detail || message;
+    } catch {
+      // ignore
+    }
+    throw new Error(message);
+  }
+  const cd = res.headers.get('Content-Disposition') || '';
+  const match = cd.match(/filename="?([^"]+)"?/i);
+  const filename = match ? match[1] : fallbackFilename;
+  const blob = await res.blob();
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+  return filename;
+}
+
+export const api = {
+  // Official KLH RAG
+  health: () => request('/health'),
+  stats: () => request('/stats'),
+  chat: (query, language = 'en', top_k = 8) =>
+    request('/chat', { method: 'POST', body: JSON.stringify({ query, language, top_k }) }),
+  retrieve: (query, top_k = 6) =>
+    request('/retrieve', { method: 'POST', body: JSON.stringify({ query, top_k }) }),
+  listPages: () => request('/documents/pages'),
+  getPage: (pageNumber) => request(`/documents/page/${pageNumber}`),
+  searchDocs: (q) => request(`/documents/search?q=${encodeURIComponent(q)}`),
+  uploadPdf: (file) => {
+    const fd = new FormData();
+    fd.append('file', file);
+    return request('/documents/upload', { method: 'POST', body: fd });
+  },
+  pdfUrl: (download = false) => `/api/documents/pdf${download ? '?download=true' : ''}`,
+  testQueries: () => request('/test-queries'),
+  runTestQueries: () => request('/test-queries/run', { method: 'POST' }),
+
+  // Academic Tools
+  calcAttendance: (payload) =>
+    request('/tools/attendance', { method: 'POST', body: JSON.stringify(payload) }),
+  calcGpa: (payload) =>
+    request('/tools/gpa', { method: 'POST', body: JSON.stringify(payload) }),
+  checkEligibility: (payload) =>
+    request('/tools/eligibility', { method: 'POST', body: JSON.stringify(payload) }),
+  planCredits: (payload) =>
+    request('/tools/credits', { method: 'POST', body: JSON.stringify(payload) }),
+  generateLetter: (payload) =>
+    request('/tools/letter', { method: 'POST', body: JSON.stringify(payload) }),
+  getFlowcharts: () => request('/flowcharts'),
+  getCompanion: () => request('/companion'),
+
+  // Smart Document Studio (Isolated Workspace)
+  studioUpload: (files) => {
+    const fd = new FormData();
+    for (const f of files) fd.append('files', f);
+    return request('/studio/upload', { method: 'POST', body: fd });
+  },
+  studioListDocs: () => request('/studio/documents'),
+  studioGetDoc: (id) => request(`/studio/documents/${id}`),
+  studioRawUrl: (id, download = false) =>
+    `/api/studio/documents/${id}/raw?ws=${encodeURIComponent(getWorkspaceId())}${download ? '&download=true' : ''}`,
+  studioDeleteDoc: (id) => request(`/studio/documents/${id}`, { method: 'DELETE' }),
+  studioClearDocs: () => request('/studio/documents', { method: 'DELETE' }),
+  studioSummarize: (payload) =>
+    request('/studio/summarize', { method: 'POST', body: JSON.stringify(payload) }),
+  studioNotes: (payload) =>
+    request('/studio/notes', { method: 'POST', body: JSON.stringify(payload) }),
+  studioHighlights: (docId) =>
+    request(`/studio/highlights/${docId}`, { method: 'POST' }),
+  studioDownloadAnnotatedPdf: (docId, filename) =>
+    downloadBlob(`/studio/highlights/${docId}/annotated-pdf`, { method: 'POST' }, `annotated_${filename}`),
+  studioExamPrep: (payload) =>
+    request('/studio/exam-prep', { method: 'POST', body: JSON.stringify(payload) }),
+  studioChat: (payload) =>
+    request('/studio/chat', { method: 'POST', body: JSON.stringify(payload) }),
+  studioChatHistory: () => request('/studio/chat/history'),
+  studioClearChat: () => request('/studio/chat/history', { method: 'DELETE' }),
+  studioCompress: (docId, level) =>
+    request('/studio/compress', { method: 'POST', body: JSON.stringify({ doc_id: docId, level }) }),
+  studioCompressUpload: (file, level) => {
+    const fd = new FormData();
+    fd.append('file', file);
+    return request(`/studio/compress-upload?level=${encodeURIComponent(level)}`, { method: 'POST', body: fd });
+  },
+  studioCompressedUrl: (compId, download = false) =>
+    `/api/studio/compressed/${compId}${download ? '?download=true' : ''}`,
+  studioExport: (title, content, format) =>
+    downloadBlob('/studio/export', { method: 'POST', body: JSON.stringify({ title, content, format }) }, `kanora_export.${format}`),
+
+  // Sessions & Bookmarks
+  listSessions: () => request('/sessions'),
+  saveSession: (session) => request('/sessions', { method: 'POST', body: JSON.stringify(session) }),
+  deleteSession: (id) => request(`/sessions/${id}`, { method: 'DELETE' }),
+  listBookmarks: () => request('/bookmarks'),
+  addBookmark: (bm) => request('/bookmarks', { method: 'POST', body: JSON.stringify(bm) }),
+  deleteBookmark: (id) => request(`/bookmarks/${id}`, { method: 'DELETE' }),
+
+  // Diagnostics & AI API Test
+  testAi: () => request('/settings/test-ai', { method: 'POST' }),
+  diagnostics: () => request('/diagnostics'),
+};

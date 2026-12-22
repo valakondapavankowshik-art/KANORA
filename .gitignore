@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets & environment
+.env
+backend/.env
+frontend/.env
+
+# Runtime database & temporary user uploads
+backend/data/kanora.db
+backend/data/kanora.db-journal
+backend/data/kanora.db-wal
+backend/data/studio_uploads/
+backend/data/studio_outputs/
+
+# Build & archive artifacts
+*.zip
+frontend/dist/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

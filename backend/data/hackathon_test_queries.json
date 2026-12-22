@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "query": "What is the minimum attendance needed for course promotion and to write the semester-end exam?",
+    "category": "Attendance",
+    "expected_pages": [12, 13, 28],
+    "expected_sections": ["Attendance requirements leading to promotion", "Course-based promotion and detention policy", "FAQs"]
+  },
+  {
+    "id": 2,
+    "query": "I have 78% attendance because of a medical emergency. Can I write the semester-end exam, what must I do, and will I get attendance marks?",
+    "category": "Attendance",
+    "expected_pages": [12, 28],
+    "expected_sections": ["Attendance requirements leading to promotion", "Attendance-based marks", "FAQs"]
+  },
+  {
+    "id": 3,
+    "query": "In the College of Engineering, how are marks split between Semester-In and Semester-End evaluation, and what is needed to pass?",
+    "category": "Assessment & Evaluation",
+    "expected_pages": [13, 14],
+    "expected_sections": ["Assessment & Evaluation", "Semester-In Evaluation", "Semester-End Evaluation"]
+  },
+  {
+    "id": 4,
+    "query": "Under absolute grading, what letter grade and grade point does 72% get? When can relative grading be used?",
+    "category": "Grading",
+    "expected_pages": [16],
+    "expected_sections": ["Grading Process", "Absolute Grading", "Relative Grading"]
+  },
+  {
+    "id": 5,
+    "query": "What are the conditions for First Class with Distinction, and does taking a supplementary exam affect it?",
+    "category": "Degree & Class",
+    "expected_pages": [11, 18],
+    "expected_sections": ["Award of Class", "Supplementary"]
+  },
+  {
+    "id": 6,
+    "query": "Who is eligible for a betterment exam, and how does it affect an Honors degree?",
+    "category": "Examinations",
+    "expected_pages": [17],
+    "expected_sections": ["Betterment"]
+  },
+  {
+    "id": 7,
+    "query": "What is the maximum number of credits I can register for in a regular semester and in the summer term?",
+    "category": "Registration & Credits",
+    "expected_pages": [6, 7, 29],
+    "expected_sections": ["Registration Process", "Summer Term Registration", "FAQs"]
+  },
+  {
+    "id": 8,
+    "query": "What is the difference between a Minor degree and a Double Major in additional credits required?",
+    "category": "Academic Flexibilities",
+    "expected_pages": [5],
+    "expected_sections": ["Program Add-ons"]
+  },
+  {
+    "id": 9,
+    "query": "What are the penalties for copying from unauthorised material and for impersonation in an examination?",
+    "category": "Discipline & Malpractice",
+    "expected_pages": [21, 22],
+    "expected_sections": ["Malpractice penalty policy"]
+  },
+  {
+    "id": 10,
+    "query": "Can I change my branch? Who is eligible, and from which semester does the change take effect?",
+    "category": "Branch Transfer",
+    "expected_pages": [10, 11, 28],
+    "expected_sections": ["Branch Transfer", "FAQs"]
+  }
+]
