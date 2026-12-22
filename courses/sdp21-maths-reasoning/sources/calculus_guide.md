@@ -21,3 +21,26 @@ The reverse power rule states integral of x^n dx = x^(n + 1) / (n + 1) + C, vali
 Always include the constant of integration C because any constant vanishes under differentiation.
 Worked example: integral of (6x^2 + 4x + 5) dx = (6/3)x^3 + (4/2)x^2 + 5x + C = 2x^3 + 2x^2 + 5x + C.
 Verification trick: differentiate your final answer and confirm it matches the original integrand.
+# Calculus: Differentiation and Integration (Extended)
+
+## Page 4: Product and Quotient Rules
+Product rule: d/dx[u * v] = u'v + uv'.
+Quotient rule: d/dx[u / v] = (u'v - uv') / v^2, for v != 0.
+
+## Page 5: Chain Rule
+Chain rule for composite functions: d/dx[f(g(x))] = f'(g(x)) * g'(x).
+
+## Page 6: Maxima and Minima
+At a local extremum, f'(x) = 0. If f''(x) > 0 it is a local minimum; if f''(x) < 0 it is a local maximum.
+
+## Page 7: Definite Integrals and Fundamental Theorem
+The definite integral from a to b of f(x) dx equals F(b) - F(a), where F'(x) = f(x).
+
+## Page 8: Area Under a Curve
+When f(x) >= 0 on [a, b], the definite integral gives the exact geometric area between y = f(x) and the x-axis.
+
+## Page 9: Integration by Substitution
+Let u = g(x), then du = g'(x) dx, transforming integral f(g(x))g'(x) dx into integral f(u) du.
+
+## Page 10: Differential Equations Introduction
+A first-order separable differential equation dy/dx = g(x)h(y) is solved by separating variables and integrating both sides.

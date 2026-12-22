@@ -28,3 +28,26 @@ BODMAS stands for Brackets, Orders (exponents and roots), Division, Multiplicati
 Division and multiplication share equal precedence and are evaluated left to right.
 Addition and subtraction share equal precedence and are evaluated left to right.
 Example: In sqrt(144) + (8 - 3)^2 * 2, evaluate brackets (5), orders (12 and 25), multiplication (50), and addition (62).
+# Algebra: Equations, Functions and Inequalities
+
+## Page 5: Systems of Two Linear Equations
+A system of two linear equations a1x + b1y = c1 and a2x + b2y = c2 can be solved by substitution, elimination, or Cramer's rule.
+If a1/a2 != b1/b2, the system has a unique intersecting solution.
+
+## Page 6: Quadratic Vertex and Parabola
+The graph of y = ax^2 + bx + c is a parabola opening upward when a > 0 and downward when a < 0.
+Its vertex lies at x = -b / (2a), which gives the minimum (a > 0) or maximum (a < 0) value.
+
+## Page 7: Sum and Product of Roots
+For ax^2 + bx + c = 0 with roots r1 and r2, r1 + r2 = -b/a and r1 * r2 = c/a.
+
+## Page 8: Linear Inequalities
+Multiplying or dividing an inequality by a negative number reverses the inequality sign.
+
+## Page 9: Exponents and Logarithms
+Key exponent laws: x^a * x^b = x^(a+b), (x^a)^b = x^(ab), and x^0 = 1 for x != 0.
+Logarithm is the inverse of exponentiation: log_b(xy) = log_b(x) + log_b(y).
+
+## Page 10: Sequences and Series
+An arithmetic progression (AP) has nth term a_n = a + (n - 1)d.
+A geometric progression (GP) has nth term a_n = a * r^(n - 1).

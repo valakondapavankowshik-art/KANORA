@@ -1,0 +1,30 @@
+services:
+  kanora-gateway:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - ENABLE_OLLAMA=true
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - OLLAMA_MODEL=llama3.2
+    volumes:
+      - ./courses:/app/courses
+      - kanora_data:/app/backend/data
+    depends_on:
+      - ollama
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["offline"]
+    volumes:
+      - ollama_models:/root/.ollama
+
+volumes:
+  kanora_data:
+  ollama_models:

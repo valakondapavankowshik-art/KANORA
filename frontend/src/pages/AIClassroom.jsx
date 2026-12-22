@@ -20,10 +20,12 @@ import {
 import { api } from '../api/client';
 import LiveProfessor from '../components/LiveProfessor';
 import AIWhiteboard from '../components/AIWhiteboard';
+import AdvancedClassroomHub from '../components/AdvancedClassroomHub';
 
 const PACKS = [
   { id: 'professor', code: 'LIVE', label: 'AI Professor (.pptx)', icon: Presentation, bg: '#FFF3C4' },
   { id: 'whiteboard', code: 'BOARD', label: 'AI Whiteboard', icon: PenTool, bg: '#DCF2E5' },
+  { id: 'advanced', code: 'LABS', label: 'Maths Lab / Scan / Kit', icon: Sparkles, bg: '#FCE0E6' },
   { id: 'sdp21', code: 'SDP 21', label: 'Maths Tutor', icon: Calculator, bg: '#FFE3D8' },
   { id: 'sdp41', code: 'SDP 41', label: 'SQL Coach', icon: Database, bg: '#DCEBF8' },
   { id: 'sdp49', code: 'SDP 49', label: 'Speaking Coach', icon: Mic, bg: '#EBE2F8' },
@@ -298,6 +300,9 @@ export default function AIClassroom() {
 
       {/* ==================== INTERACTIVE AI WHITEBOARD ==================== */}
       {pack === 'whiteboard' && <AIWhiteboard initialSteps={mathRes?.steps || []} />}
+
+      {/* ==================== ADVANCED LABS / SCAN / QUIZ / PODCAST / ROOM / KIT ==================== */}
+      {pack === 'advanced' && <AdvancedClassroomHub />}
 
       {/* ==================== SDP 21: MATHS REASONING TUTOR ==================== */}
       {pack === 'sdp21' && (

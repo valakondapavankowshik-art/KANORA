@@ -52,3 +52,27 @@ All results below come from actual executions of `backend/test_audit.py`, `backe
 1. **External Generative LLM Key Not Configured:** No `GEMINI_API_KEY`, `OPENAI_API_KEY`, or `GROQ_API_KEY` is currently set in `backend/.env`. KANORA runs honestly on its **Grounded Extractive RAG (Local)** engine (fast, zero cost, zero hard-coded answers). Adding a key to `backend/.env` (see `backend/.env.example`) immediately enables generative answers and fluent Telugu/Hindi prose translation.
 2. **Tesseract OCR Binary Not Installed:** Python `pytesseract` is installed, but the host OS does not have `tesseract.exe` installed (`C:\Program Files\Tesseract-OCR\tesseract.exe` absent). PNG/JPG and scanned image-only PDFs honestly report OCR unavailable until Tesseract is installed on the machine.
 3. **Legacy Binary Office Formats (`.doc`, `.ppt`, `.xls`):** Modern `.docx`, `.pptx`, `.xlsx`, and `.csv` are fully parsed natively. Legacy binary `.doc`/`.ppt`/`.xls` return a clear message requesting conversion to `.docx`/`.pptx`/`.xlsx`/`.pdf` (no LibreOffice installed).
+
+---
+
+## 4. Problem 4 (KLH-AI Tutor — Team 21) Requirement-by-Requirement Audit Checklist
+
+| Requirement | Status | Verified Evidence / Honest Notes |
+|---|---|---|
+| **3 Course Packs (`sdp21`, `sdp41`, `sdp49`)** | **TESTED** | Each has `course.yaml`, **3 self-written CC-BY-4.0 sources**, **30 pages** total, and `eval/questions.jsonl` (10 questions each). |
+| **Data-Driven Course Loader & Surprise Course** | **TESTED** | `POST /api/tutor/courses/upload-pack` ingests `.zip` (`course.yaml` + `sources/`) without code changes. |
+| **Isolated Per-Course RAG + Eval (`Hit Rate@5`, `MRR`)** | **TESTED** | `GET /api/tutor/courses/{id}/eval` verified **Hit@5 = 10/10 (1.0), MRR = 1.0** on all 3 courses; off-course refused. |
+| **Module 1: Teach Mode (6–8 Slides + KLH `.pptx`)** | **TESTED** | `POST /api/tutor/teach` generates 7-slide JSON + downloadable 16:9 KLH maroon/navy `.pptx` (`48 KB`, `59 ms`), opened with `python-pptx`. |
+| **Live AI Professor Player + Raise Hand + Captions** | **IMPLEMENTED** | `LiveProfessor.jsx` implements play/pause/prev/next/speed (`0.75x–1.5x`), bullet highlight, captions, Raise Hand + Resume, and Web Speech TTS. |
+| **Interactive AI Whiteboard** | **IMPLEMENTED** | `AIWhiteboard.jsx` supports pen, eraser, colors, clear, PNG download, and step-by-step math reveal. |
+| **Handwritten Mistake Detector & Camera Maths** | **IMPLEMENTED** | `POST /api/tutor/vision/check-handwriting` verifies steps with AST/SymPy-style solver; Tesseract OCR runs on Railway (`/usr/bin/tesseract`) and requests manual step review if OCR is absent locally. |
+| **Interactive Maths Lab (2D/3D-style sliders)** | **IMPLEMENTED** | `AdvancedClassroomHub.jsx` provides live SVG parabola `f(x)=ax^2+bx+c`, derivative slope `f'(x)`, and vertex calculation. |
+| **SQL Playground (`SDP 41`)** | **TESTED** | Isolated in-memory SQLite sandbox, schema explorer, 6 challenges, mutation blocking (`DROP TABLE` blocked). |
+| **Public Speaking Coach (`SDP 49`)** | **TESTED** | Real WPM, filler words, vocabulary variety, structure score, and spoken feedback. |
+| **Adaptive Quiz, Spoken Viva & Student Progress** | **IMPLEMENTED** | `POST /api/tutor/quiz`, `POST /api/tutor/viva/score`, `GET /api/tutor/progress/{course_id}` backed by SQLite. |
+| **AI Study Podcast** | **IMPLEMENTED** | `POST /api/tutor/podcast` generates 2-speaker dialogue with citations + Web Speech playback. |
+| **One-Click Study Kit (`.zip`)** | **IMPLEMENTED** | `GET /api/tutor/study-kit/{course_id}` bundles `.pptx`, PDF notes, Markdown summary, and deck JSON. |
+| **Group Study Room (WebSocket)** | **IMPLEMENTED** | `WS /api/tutor/ws/room/{room_code}` real-time room messaging. |
+| **JWT Auth (15m/7d) & Role Enforcement** | **TESTED** | `401` (no token), `403` (student on faculty/admin), `200` (faculty/admin) verified in `test_tutor.py`. |
+| **Lecture MP4 Video Export** | **UNSUPPORTED ON HOST** | `GET /api/tutor/video/{id}` returns honest `501` when `ffmpeg` is not installed (never fakes `.mp4`). |
+| **Genuine Offline Ollama + Piper TTS** | **LOCAL PROFILE** | `docker-compose.yml` provides `--profile offline` with Ollama; cloud Railway container cannot run local GPU/CPU LLMs without a local host. |

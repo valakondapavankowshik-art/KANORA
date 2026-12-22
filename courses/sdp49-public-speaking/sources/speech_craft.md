@@ -17,3 +17,25 @@ Common filler words include "um", "uh", "like", "basically", "actually", "litera
 Fillers occur when a speaker's mouth moves faster than their next thought.
 Technique: replace every filler word with a calm silent pause; silence sounds confident while fillers sound uncertain.
 Keep filler word density below 2 percent of total words.
+# Speech Structure and Fluency (Pages 4-10)
+
+## Page 4: Rule of Three
+Audiences remember ideas grouped in threes (e.g., Problem, Solution, Impact).
+
+## Page 5: Active vs Passive Voice
+Prefer active verbs ("We built KANORA") over passive phrasing ("KANORA was built") for stronger energy.
+
+## Page 6: Eliminating Verbal Crutches
+Record a 30-second practice clip and count repeated words ("so", "basically", "actually") to build awareness.
+
+## Page 7: Opening with a Question
+A rhetorical or real question immediately activates audience curiosity.
+
+## Page 8: Closing with Impact
+End on a memorable takeaway rather than trailing off with "that's it".
+
+## Page 9: Adapting to Audience Expertise
+Adjust technical depth depending on whether you are addressing peers, faculty, or industry judges.
+
+## Page 10: Rhythm and Sentence Length
+Mix short punchy sentences (6–10 words) with medium explanatory sentences (14–20 words).
