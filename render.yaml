@@ -1,13 +1,11 @@
 services:
   - type: web
-    name: kanora-backend
-    runtime: python
-    rootDir: backend
-    buildCommand: pip install -r requirements.txt
-    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    name: kanora-academic-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
     envVars:
-      - key: PYTHON_VERSION
-        value: 3.12.7
       - key: GEMINI_API_KEY
         sync: false
       - key: GROQ_API_KEY
